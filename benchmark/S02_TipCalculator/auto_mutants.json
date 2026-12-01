@@ -1,0 +1,200 @@
+[
+ {
+  "id": "A01",
+  "category": "ROR",
+  "description": "line 4: '<' -> '<='",
+  "edits": [
+   {
+    "find": "llCents < 0) {\n  ",
+    "replace": "llCents <= 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "ROR",
+  "description": "line 4: '<' -> '>'",
+  "edits": [
+   {
+    "find": "llCents < 0) {\n  ",
+    "replace": "llCents > 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "CRP",
+  "description": "line 4: '0' -> '1'",
+  "edits": [
+   {
+    "find": "Cents < 0) {\n    ",
+    "replace": "Cents < 1) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "ROR",
+  "description": "line 7: '<' -> '<='",
+  "edits": [
+   {
+    "find": "percent < 0 || pe",
+    "replace": "percent <= 0 || pe"
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "ROR",
+  "description": "line 7: '<' -> '>'",
+  "edits": [
+   {
+    "find": "percent < 0 || pe",
+    "replace": "percent > 0 || pe"
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "CRP",
+  "description": "line 7: '0' -> '1'",
+  "edits": [
+   {
+    "find": "rcent < 0 || perc",
+    "replace": "rcent < 1 || perc"
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "LCR",
+  "description": "line 7: '||' -> '&&'",
+  "edits": [
+   {
+    "find": "ent < 0 || percent",
+    "replace": "ent < 0 && percent"
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "ROR",
+  "description": "line 7: '>' -> '>='",
+  "edits": [
+   {
+    "find": "percent > 100) {\n",
+    "replace": "percent >= 100) {\n"
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "ROR",
+  "description": "line 7: '>' -> '<'",
+  "edits": [
+   {
+    "find": "percent > 100) {\n",
+    "replace": "percent < 100) {\n"
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "CRP",
+  "description": "line 7: '100' -> '101'",
+  "edits": [
+   {
+    "find": "rcent > 100) {\n    ",
+    "replace": "rcent > 101) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "CRP",
+  "description": "line 7: '100' -> '99'",
+  "edits": [
+   {
+    "find": "rcent > 100) {\n    ",
+    "replace": "rcent > 99) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "category": "AOR",
+  "description": "line 10: '*' -> '/'",
+  "edits": [
+   {
+    "find": "llCents * percent",
+    "replace": "llCents / percent"
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "category": "AOR",
+  "description": "line 11: '+' -> '-'",
+  "edits": [
+   {
+    "find": "(scaled + 50) / 1",
+    "replace": "(scaled - 50) / 1"
+   }
+  ]
+ },
+ {
+  "id": "A14",
+  "category": "CRP",
+  "description": "line 11: '50' -> '51'",
+  "edits": [
+   {
+    "find": "caled + 50) / 100)",
+    "replace": "caled + 51) / 100)"
+   }
+  ]
+ },
+ {
+  "id": "A15",
+  "category": "CRP",
+  "description": "line 11: '50' -> '49'",
+  "edits": [
+   {
+    "find": "caled + 50) / 100)",
+    "replace": "caled + 49) / 100)"
+   }
+  ]
+ },
+ {
+  "id": "A16",
+  "category": "AOR",
+  "description": "line 11: '/' -> '*'",
+  "edits": [
+   {
+    "find": "d + 50) / 100);\n ",
+    "replace": "d + 50) * 100);\n "
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "category": "CRP",
+  "description": "line 11: '100' -> '101'",
+  "edits": [
+   {
+    "find": "+ 50) / 100);\n    }",
+    "replace": "+ 50) / 101);\n    }"
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "category": "CRP",
+  "description": "line 11: '100' -> '99'",
+  "edits": [
+   {
+    "find": "+ 50) / 100);\n    }",
+    "replace": "+ 50) / 99);\n    }"
+   }
+  ]
+ }
+]

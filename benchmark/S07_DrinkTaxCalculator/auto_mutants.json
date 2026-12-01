@@ -1,0 +1,233 @@
+[
+ {
+  "id": "A01",
+  "category": "ROR",
+  "description": "line 4: '<' -> '<='",
+  "edits": [
+   {
+    "find": "alCents < 0) {\n  ",
+    "replace": "alCents <= 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "ROR",
+  "description": "line 4: '<' -> '>'",
+  "edits": [
+   {
+    "find": "alCents < 0) {\n  ",
+    "replace": "alCents > 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "CRP",
+  "description": "line 4: '0' -> '1'",
+  "edits": [
+   {
+    "find": "Cents < 0) {\n    ",
+    "replace": "Cents < 1) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "AOR",
+  "description": "line 7: '*' -> '/'",
+  "edits": [
+   {
+    "find": "alCents * 5L, 100",
+    "replace": "alCents / 5L, 100"
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "CRP",
+  "description": "line 7: '5L' -> '6L'",
+  "edits": [
+   {
+    "find": "Cents * 5L, 100);\n",
+    "replace": "Cents * 6L, 100);\n"
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "CRP",
+  "description": "line 7: '5L' -> '4L'",
+  "edits": [
+   {
+    "find": "Cents * 5L, 100);\n",
+    "replace": "Cents * 4L, 100);\n"
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "CRP",
+  "description": "line 7: '100' -> '101'",
+  "edits": [
+   {
+    "find": "s * 5L, 100);\n     ",
+    "replace": "s * 5L, 101);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "CRP",
+  "description": "line 7: '100' -> '99'",
+  "edits": [
+   {
+    "find": "s * 5L, 100);\n     ",
+    "replace": "s * 5L, 99);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "AOR",
+  "description": "line 8: '*' -> '/'",
+  "edits": [
+   {
+    "find": "alCents * 10L, 10",
+    "replace": "alCents / 10L, 10"
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "CRP",
+  "description": "line 8: '10L' -> '11L'",
+  "edits": [
+   {
+    "find": "Cents * 10L, 100) :",
+    "replace": "Cents * 11L, 100) :"
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "CRP",
+  "description": "line 8: '10L' -> '9L'",
+  "edits": [
+   {
+    "find": "Cents * 10L, 100) :",
+    "replace": "Cents * 9L, 100) :"
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "category": "CRP",
+  "description": "line 8: '100' -> '101'",
+  "edits": [
+   {
+    "find": " * 10L, 100) : 0;\n ",
+    "replace": " * 10L, 101) : 0;\n "
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "category": "CRP",
+  "description": "line 8: '100' -> '99'",
+  "edits": [
+   {
+    "find": " * 10L, 100) : 0;\n ",
+    "replace": " * 10L, 99) : 0;\n "
+   }
+  ]
+ },
+ {
+  "id": "A14",
+  "category": "CRP",
+  "description": "line 8: '0' -> '1'",
+  "edits": [
+   {
+    "find": " 100) : 0;\n      ",
+    "replace": " 100) : 1;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A15",
+  "category": "AOR",
+  "description": "line 9: '+' -> '-'",
+  "edits": [
+   {
+    "find": "alCents + gst + p",
+    "replace": "alCents - gst + p"
+   }
+  ]
+ },
+ {
+  "id": "A16",
+  "category": "AOR",
+  "description": "line 9: '+' -> '-'",
+  "edits": [
+   {
+    "find": "s + gst + pst;\n  ",
+    "replace": "s + gst - pst;\n  "
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "category": "AOR",
+  "description": "line 13: '+' -> '-'",
+  "edits": [
+   {
+    "find": "merator + denomin",
+    "replace": "merator - denomin"
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "category": "AOR",
+  "description": "line 13: '/' -> '*'",
+  "edits": [
+   {
+    "find": "minator / 2) / de",
+    "replace": "minator * 2) / de"
+   }
+  ]
+ },
+ {
+  "id": "A19",
+  "category": "CRP",
+  "description": "line 13: '2' -> '3'",
+  "edits": [
+   {
+    "find": "nator / 2) / deno",
+    "replace": "nator / 3) / deno"
+   }
+  ]
+ },
+ {
+  "id": "A20",
+  "category": "CRP",
+  "description": "line 13: '2' -> '1'",
+  "edits": [
+   {
+    "find": "nator / 2) / deno",
+    "replace": "nator / 1) / deno"
+   }
+  ]
+ },
+ {
+  "id": "A21",
+  "category": "AOR",
+  "description": "line 13: '/' -> '*'",
+  "edits": [
+   {
+    "find": "or / 2) / denomin",
+    "replace": "or / 2) * denomin"
+   }
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+spec,basic_killed,basic_faults,basic_false_alarm_tests,checklist_killed,checklist_faults,checklist_false_alarm_tests
+S01_TabSplitter,3,3,1,3,3,0
+S02_TipCalculator,3,3,0,3,3,0
+S03_HappyHourPricer,3,3,0,3,3,0
+S04_LastCallPolicy,3,3,0,3,3,0
+S05_AgeVerifier,3,3,0,3,3,0
+S06_TipPool,3,3,0,3,3,0
+S07_DrinkTaxCalculator,3,3,0,3,3,0
+S08_PourCostCalculator,3,3,0,3,3,0
+S09_BlackjackHand,3,3,0,3,3,0
+S10_BlackjackPayout,3,3,3,3,3,1
+S11_ChipColorUp,3,3,0,0,0,0
+S12_ShiftPayCalculator,3,3,1,0,0,0
+S13_VenueCapacity,3,3,0,0,0,0
+S14_RoulettePayout,0,0,0,0,0,0
+S15_ParLevelOrdering,0,0,0,0,0,0

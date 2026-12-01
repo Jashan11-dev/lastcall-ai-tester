@@ -1,0 +1,409 @@
+[
+ {
+  "id": "A01",
+  "category": "ROR",
+  "description": "line 6: '==' -> '!='",
+  "edits": [
+   {
+    "find": " (cards == null) {",
+    "replace": " (cards != null) {"
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "CRP",
+  "description": "line 9: '0' -> '1'",
+  "edits": [
+   {
+    "find": "total = 0;\n      ",
+    "replace": "total = 1;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "CRP",
+  "description": "line 10: '0' -> '1'",
+  "edits": [
+   {
+    "find": "tAces = 0;\n      ",
+    "replace": "tAces = 1;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "ROR",
+  "description": "line 13: '==' -> '!='",
+  "edits": [
+   {
+    "find": " (value == 11) {\n ",
+    "replace": " (value != 11) {\n "
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "CRP",
+  "description": "line 13: '11' -> '12'",
+  "edits": [
+   {
+    "find": "alue == 11) {\n    ",
+    "replace": "alue == 12) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "CRP",
+  "description": "line 13: '11' -> '10'",
+  "edits": [
+   {
+    "find": "alue == 11) {\n    ",
+    "replace": "alue == 10) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "ROR",
+  "description": "line 18: '>' -> '>='",
+  "edits": [
+   {
+    "find": " (total > 21 && s",
+    "replace": " (total >= 21 && s"
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "ROR",
+  "description": "line 18: '>' -> '<'",
+  "edits": [
+   {
+    "find": " (total > 21 && s",
+    "replace": " (total < 21 && s"
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "CRP",
+  "description": "line 18: '21' -> '22'",
+  "edits": [
+   {
+    "find": "total > 21 && soft",
+    "replace": "total > 22 && soft"
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "CRP",
+  "description": "line 18: '21' -> '20'",
+  "edits": [
+   {
+    "find": "total > 21 && soft",
+    "replace": "total > 20 && soft"
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "LCR",
+  "description": "line 18: '&&' -> '||'",
+  "edits": [
+   {
+    "find": "al > 21 && softAce",
+    "replace": "al > 21 || softAce"
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "category": "ROR",
+  "description": "line 18: '>' -> '>='",
+  "edits": [
+   {
+    "find": "oftAces > 0) {\n  ",
+    "replace": "oftAces >= 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "category": "ROR",
+  "description": "line 18: '>' -> '<'",
+  "edits": [
+   {
+    "find": "oftAces > 0) {\n  ",
+    "replace": "oftAces < 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A14",
+  "category": "CRP",
+  "description": "line 18: '0' -> '1'",
+  "edits": [
+   {
+    "find": "tAces > 0) {\n    ",
+    "replace": "tAces > 1) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A15",
+  "category": "CRP",
+  "description": "line 19: '10' -> '11'",
+  "edits": [
+   {
+    "find": "otal -= 10;\n      ",
+    "replace": "otal -= 11;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A16",
+  "category": "CRP",
+  "description": "line 19: '10' -> '9'",
+  "edits": [
+   {
+    "find": "otal -= 10;\n      ",
+    "replace": "otal -= 9;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "category": "ROR",
+  "description": "line 28: '==' -> '!='",
+  "edits": [
+   {
+    "find": ".size() == 2 && va",
+    "replace": ".size() != 2 && va"
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "category": "CRP",
+  "description": "line 28: '2' -> '3'",
+  "edits": [
+   {
+    "find": "ze() == 2 && valu",
+    "replace": "ze() == 3 && valu"
+   }
+  ]
+ },
+ {
+  "id": "A19",
+  "category": "CRP",
+  "description": "line 28: '2' -> '1'",
+  "edits": [
+   {
+    "find": "ze() == 2 && valu",
+    "replace": "ze() == 1 && valu"
+   }
+  ]
+ },
+ {
+  "id": "A20",
+  "category": "LCR",
+  "description": "line 28: '&&' -> '||'",
+  "edits": [
+   {
+    "find": "() == 2 && value =",
+    "replace": "() == 2 || value ="
+   }
+  ]
+ },
+ {
+  "id": "A21",
+  "category": "ROR",
+  "description": "line 28: '==' -> '!='",
+  "edits": [
+   {
+    "find": "& value == 21;\n   ",
+    "replace": "& value != 21;\n   "
+   }
+  ]
+ },
+ {
+  "id": "A22",
+  "category": "CRP",
+  "description": "line 28: '21' -> '22'",
+  "edits": [
+   {
+    "find": "alue == 21;\n    }\n",
+    "replace": "alue == 22;\n    }\n"
+   }
+  ]
+ },
+ {
+  "id": "A23",
+  "category": "CRP",
+  "description": "line 28: '21' -> '20'",
+  "edits": [
+   {
+    "find": "alue == 21;\n    }\n",
+    "replace": "alue == 20;\n    }\n"
+   }
+  ]
+ },
+ {
+  "id": "A24",
+  "category": "ROR",
+  "description": "line 32: '==' -> '!='",
+  "edits": [
+   {
+    "find": "f (card == null) {",
+    "replace": "f (card != null) {"
+   }
+  ]
+ },
+ {
+  "id": "A25",
+  "category": "CRP",
+  "description": "line 37: '11' -> '12'",
+  "edits": [
+   {
+    "find": " return 11;\n      ",
+    "replace": " return 12;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A26",
+  "category": "CRP",
+  "description": "line 37: '11' -> '10'",
+  "edits": [
+   {
+    "find": " return 11;\n      ",
+    "replace": " return 10;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A27",
+  "category": "CRP",
+  "description": "line 41: '10' -> '11'",
+  "edits": [
+   {
+    "find": " return 10;\n      ",
+    "replace": " return 11;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A28",
+  "category": "CRP",
+  "description": "line 41: '10' -> '9'",
+  "edits": [
+   {
+    "find": " return 10;\n      ",
+    "replace": " return 9;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A29",
+  "category": "ROR",
+  "description": "line 45: '>=' -> '>'",
+  "edits": [
+   {
+    "find": "  if (n >= 2 && n ",
+    "replace": "  if (n > 2 && n "
+   }
+  ]
+ },
+ {
+  "id": "A30",
+  "category": "ROR",
+  "description": "line 45: '>=' -> '<'",
+  "edits": [
+   {
+    "find": "  if (n >= 2 && n ",
+    "replace": "  if (n < 2 && n "
+   }
+  ]
+ },
+ {
+  "id": "A31",
+  "category": "CRP",
+  "description": "line 45: '2' -> '3'",
+  "edits": [
+   {
+    "find": "f (n >= 2 && n <=",
+    "replace": "f (n >= 3 && n <="
+   }
+  ]
+ },
+ {
+  "id": "A32",
+  "category": "CRP",
+  "description": "line 45: '2' -> '1'",
+  "edits": [
+   {
+    "find": "f (n >= 2 && n <=",
+    "replace": "f (n >= 1 && n <="
+   }
+  ]
+ },
+ {
+  "id": "A33",
+  "category": "LCR",
+  "description": "line 45: '&&' -> '||'",
+  "edits": [
+   {
+    "find": "(n >= 2 && n <= 10",
+    "replace": "(n >= 2 || n <= 10"
+   }
+  ]
+ },
+ {
+  "id": "A34",
+  "category": "ROR",
+  "description": "line 45: '<=' -> '<'",
+  "edits": [
+   {
+    "find": " 2 && n <= 10) {\n ",
+    "replace": " 2 && n < 10) {\n "
+   }
+  ]
+ },
+ {
+  "id": "A35",
+  "category": "ROR",
+  "description": "line 45: '<=' -> '>'",
+  "edits": [
+   {
+    "find": " 2 && n <= 10) {\n ",
+    "replace": " 2 && n > 10) {\n "
+   }
+  ]
+ },
+ {
+  "id": "A36",
+  "category": "CRP",
+  "description": "line 45: '10' -> '11'",
+  "edits": [
+   {
+    "find": "&& n <= 10) {\n    ",
+    "replace": "&& n <= 11) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A37",
+  "category": "CRP",
+  "description": "line 45: '10' -> '9'",
+  "edits": [
+   {
+    "find": "&& n <= 10) {\n    ",
+    "replace": "&& n <= 9) {\n    "
+   }
+  ]
+ }
+]

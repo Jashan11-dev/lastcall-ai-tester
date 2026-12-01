@@ -1,0 +1,266 @@
+[
+ {
+  "id": "A01",
+  "category": "ROR",
+  "description": "line 7: '==' -> '!='",
+  "edits": [
+   {
+    "find": "rthDate == null ||",
+    "replace": "rthDate != null ||"
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "LCR",
+  "description": "line 7: '||' -> '&&'",
+  "edits": [
+   {
+    "find": "== null || today =",
+    "replace": "== null && today ="
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "ROR",
+  "description": "line 7: '==' -> '!='",
+  "edits": [
+   {
+    "find": "| today == null) {",
+    "replace": "| today != null) {"
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "ROR",
+  "description": "line 14: '==' -> '!='",
+  "edits": [
+   {
+    "find": "Value() == 2 && bi",
+    "replace": "Value() != 2 && bi"
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "CRP",
+  "description": "line 14: '2' -> '3'",
+  "edits": [
+   {
+    "find": "ue() == 2 && birt",
+    "replace": "ue() == 3 && birt"
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "CRP",
+  "description": "line 14: '2' -> '1'",
+  "edits": [
+   {
+    "find": "ue() == 2 && birt",
+    "replace": "ue() == 1 && birt"
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "LCR",
+  "description": "line 14: '&&' -> '||'",
+  "edits": [
+   {
+    "find": "() == 2 && birthDa",
+    "replace": "() == 2 || birthDa"
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "ROR",
+  "description": "line 14: '==' -> '!='",
+  "edits": [
+   {
+    "find": "Month() == 29) {\n ",
+    "replace": "Month() != 29) {\n "
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "CRP",
+  "description": "line 14: '29' -> '30'",
+  "edits": [
+   {
+    "find": "th() == 29) {\n    ",
+    "replace": "th() == 30) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "CRP",
+  "description": "line 14: '29' -> '28'",
+  "edits": [
+   {
+    "find": "th() == 29) {\n    ",
+    "replace": "th() == 28) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "AOR",
+  "description": "line 15: '+' -> '-'",
+  "edits": [
+   {
+    "find": "tYear() + 19;\n   ",
+    "replace": "tYear() - 19;\n   "
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "category": "CRP",
+  "description": "line 15: '19' -> '20'",
+  "edits": [
+   {
+    "find": "ear() + 19;\n      ",
+    "replace": "ear() + 20;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "category": "CRP",
+  "description": "line 15: '19' -> '18'",
+  "edits": [
+   {
+    "find": "ear() + 19;\n      ",
+    "replace": "ear() + 18;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A14",
+  "category": "CRP",
+  "description": "line 16: '2' -> '3'",
+  "edits": [
+   {
+    "find": "f(year, 2, 29) : ",
+    "replace": "f(year, 3, 29) : "
+   }
+  ]
+ },
+ {
+  "id": "A15",
+  "category": "CRP",
+  "description": "line 16: '2' -> '1'",
+  "edits": [
+   {
+    "find": "f(year, 2, 29) : ",
+    "replace": "f(year, 1, 29) : "
+   }
+  ]
+ },
+ {
+  "id": "A16",
+  "category": "CRP",
+  "description": "line 16: '29' -> '30'",
+  "edits": [
+   {
+    "find": "ear, 2, 29) : Loca",
+    "replace": "ear, 2, 30) : Loca"
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "category": "CRP",
+  "description": "line 16: '29' -> '28'",
+  "edits": [
+   {
+    "find": "ear, 2, 29) : Loca",
+    "replace": "ear, 2, 28) : Loca"
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "category": "CRP",
+  "description": "line 16: '3' -> '4'",
+  "edits": [
+   {
+    "find": "f(year, 3, 1);\n  ",
+    "replace": "f(year, 4, 1);\n  "
+   }
+  ]
+ },
+ {
+  "id": "A19",
+  "category": "CRP",
+  "description": "line 16: '3' -> '2'",
+  "edits": [
+   {
+    "find": "f(year, 3, 1);\n  ",
+    "replace": "f(year, 2, 1);\n  "
+   }
+  ]
+ },
+ {
+  "id": "A20",
+  "category": "CRP",
+  "description": "line 16: '1' -> '2'",
+  "edits": [
+   {
+    "find": "ear, 3, 1);\n     ",
+    "replace": "ear, 3, 2);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A21",
+  "category": "CRP",
+  "description": "line 16: '1' -> '0'",
+  "edits": [
+   {
+    "find": "ear, 3, 1);\n     ",
+    "replace": "ear, 3, 0);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A22",
+  "category": "CRP",
+  "description": "line 18: '19' -> '20'",
+  "edits": [
+   {
+    "find": "usYears(19);\n     ",
+    "replace": "usYears(20);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A23",
+  "category": "CRP",
+  "description": "line 18: '19' -> '18'",
+  "edits": [
+   {
+    "find": "usYears(19);\n     ",
+    "replace": "usYears(18);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A24",
+  "category": "UOI",
+  "description": "line 20: '!' -> '(removed)'",
+  "edits": [
+   {
+    "find": " return !today.is",
+    "replace": " return today.is"
+   }
+  ]
+ }
+]

@@ -1,0 +1,233 @@
+[
+ {
+  "id": "A01",
+  "category": "ROR",
+  "description": "line 4: '<' -> '<='",
+  "edits": [
+   {
+    "find": "(onHand < 0 || pa",
+    "replace": "(onHand <= 0 || pa"
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "ROR",
+  "description": "line 4: '<' -> '>'",
+  "edits": [
+   {
+    "find": "(onHand < 0 || pa",
+    "replace": "(onHand > 0 || pa"
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "CRP",
+  "description": "line 4: '0' -> '1'",
+  "edits": [
+   {
+    "find": "nHand < 0 || parL",
+    "replace": "nHand < 1 || parL"
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "LCR",
+  "description": "line 4: '||' -> '&&'",
+  "edits": [
+   {
+    "find": "and < 0 || parLeve",
+    "replace": "and < 0 && parLeve"
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "ROR",
+  "description": "line 4: '<' -> '<='",
+  "edits": [
+   {
+    "find": "arLevel < 0) {\n  ",
+    "replace": "arLevel <= 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "ROR",
+  "description": "line 4: '<' -> '>'",
+  "edits": [
+   {
+    "find": "arLevel < 0) {\n  ",
+    "replace": "arLevel > 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "CRP",
+  "description": "line 4: '0' -> '1'",
+  "edits": [
+   {
+    "find": "Level < 0) {\n    ",
+    "replace": "Level < 1) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "ROR",
+  "description": "line 7: '<' -> '<='",
+  "edits": [
+   {
+    "find": "aseSize < 1) {\n  ",
+    "replace": "aseSize <= 1) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "ROR",
+  "description": "line 7: '<' -> '>'",
+  "edits": [
+   {
+    "find": "aseSize < 1) {\n  ",
+    "replace": "aseSize > 1) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "CRP",
+  "description": "line 7: '1' -> '2'",
+  "edits": [
+   {
+    "find": "eSize < 1) {\n    ",
+    "replace": "eSize < 2) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "CRP",
+  "description": "line 7: '1' -> '0'",
+  "edits": [
+   {
+    "find": "eSize < 1) {\n    ",
+    "replace": "eSize < 0) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "category": "ROR",
+  "description": "line 10: '>=' -> '>'",
+  "edits": [
+   {
+    "find": "(onHand >= parLeve",
+    "replace": "(onHand > parLeve"
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "category": "ROR",
+  "description": "line 10: '>=' -> '<'",
+  "edits": [
+   {
+    "find": "(onHand >= parLeve",
+    "replace": "(onHand < parLeve"
+   }
+  ]
+ },
+ {
+  "id": "A14",
+  "category": "CRP",
+  "description": "line 11: '0' -> '1'",
+  "edits": [
+   {
+    "find": " return 0;\n      ",
+    "replace": " return 1;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A15",
+  "category": "AOR",
+  "description": "line 13: '-' -> '+'",
+  "edits": [
+   {
+    "find": "arLevel - onHand;",
+    "replace": "arLevel + onHand;"
+   }
+  ]
+ },
+ {
+  "id": "A16",
+  "category": "AOR",
+  "description": "line 14: '+' -> '-'",
+  "edits": [
+   {
+    "find": "deficit + caseSiz",
+    "replace": "deficit - caseSiz"
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "category": "AOR",
+  "description": "line 14: '-' -> '+'",
+  "edits": [
+   {
+    "find": "aseSize - 1) / ca",
+    "replace": "aseSize + 1) / ca"
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "category": "CRP",
+  "description": "line 14: '1' -> '2'",
+  "edits": [
+   {
+    "find": "eSize - 1) / case",
+    "replace": "eSize - 2) / case"
+   }
+  ]
+ },
+ {
+  "id": "A19",
+  "category": "CRP",
+  "description": "line 14: '1' -> '0'",
+  "edits": [
+   {
+    "find": "eSize - 1) / case",
+    "replace": "eSize - 0) / case"
+   }
+  ]
+ },
+ {
+  "id": "A20",
+  "category": "AOR",
+  "description": "line 14: '/' -> '*'",
+  "edits": [
+   {
+    "find": "ze - 1) / caseSiz",
+    "replace": "ze - 1) * caseSiz"
+   }
+  ]
+ },
+ {
+  "id": "A21",
+  "category": "AOR",
+  "description": "line 15: '*' -> '/'",
+  "edits": [
+   {
+    "find": "n cases * caseSiz",
+    "replace": "n cases / caseSiz"
+   }
+  ]
+ }
+]

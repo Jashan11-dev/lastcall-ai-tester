@@ -48,6 +48,7 @@ class Spec:
     reference_file: Path = None
     mutants: list = field(default_factory=list)
     oracle_file: Path = None
+    mutant_set: str = "seeded"
 
     @property
     def test_class(self) -> str:
@@ -61,7 +62,8 @@ class Spec:
         return (self.dir / "spec.md").read_text(encoding="utf-8")
 
 
-def load_specs(only=None) -> list:
+def load_specs(only=None, mutant_set="seeded") -> list:
+    """mutant_set: 'seeded' (mutants.json, Experiment 1) or 'auto' (auto_mutants.json, Experiment 2)."""
     specs = []
     for d in sorted(BENCHMARK.iterdir()):
         if not d.is_dir() or not re.match(r"S\d\d_", d.name):
@@ -70,12 +72,13 @@ def load_specs(only=None) -> list:
             continue
         name = d.name.split("_", 1)[1]
         ref = d / "reference" / f"{name}Impl.java"
-        mutants = [Mutant(**m) for m in json.loads((d / "mutants.json").read_text(encoding="utf-8"))]
+        mfile = d / ("mutants.json" if mutant_set == "seeded" else "auto_mutants.json")
+        mutants = [Mutant(**m) for m in json.loads(mfile.read_text(encoding="utf-8"))] if mfile.exists() else []
         oracle = next((d / "oracle").glob("*.java"), None)
         specs.append(Spec(
             id=d.name, dir=d, name=name, impl_class=f"{name}Impl",
             api_files=sorted((d / "api").glob("*.java")),
-            reference_file=ref, mutants=mutants, oracle_file=oracle,
+            reference_file=ref, mutants=mutants, oracle_file=oracle, mutant_set=mutant_set,
         ))
     return specs
 
@@ -189,7 +192,7 @@ def parse_junit_xml(path: Path) -> dict:
 
 def build_variants(spec: Spec, rebuild=False) -> dict:
     """Compile api + reference, and api + each mutant. Returns {variant_id: classes_dir}."""
-    base = BUILD / "_cut" / spec.id
+    base = BUILD / "_cut" / spec.mutant_set / spec.id
     variants = {}
     ref_src = spec.reference_file.read_text(encoding="utf-8")
     sources = {"reference": ref_src}

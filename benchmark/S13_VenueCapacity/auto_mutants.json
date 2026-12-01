@@ -1,0 +1,123 @@
+[
+ {
+  "id": "A01",
+  "category": "ROR",
+  "description": "line 6: '<' -> '<='",
+  "edits": [
+   {
+    "find": "apacity < 1) {\n  ",
+    "replace": "apacity <= 1) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "ROR",
+  "description": "line 6: '<' -> '>'",
+  "edits": [
+   {
+    "find": "apacity < 1) {\n  ",
+    "replace": "apacity > 1) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "CRP",
+  "description": "line 6: '1' -> '2'",
+  "edits": [
+   {
+    "find": "acity < 1) {\n    ",
+    "replace": "acity < 2) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "CRP",
+  "description": "line 6: '1' -> '0'",
+  "edits": [
+   {
+    "find": "acity < 1) {\n    ",
+    "replace": "acity < 0) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "ROR",
+  "description": "line 14: '<' -> '<='",
+  "edits": [
+   {
+    "find": "current < maxCapa",
+    "replace": "current <= maxCapa"
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "ROR",
+  "description": "line 14: '<' -> '>'",
+  "edits": [
+   {
+    "find": "current < maxCapa",
+    "replace": "current > maxCapa"
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "BLR",
+  "description": "line 16: 'true' -> 'false'",
+  "edits": [
+   {
+    "find": " return true;\n      ",
+    "replace": " return false;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "BLR",
+  "description": "line 18: 'false' -> 'true'",
+  "edits": [
+   {
+    "find": " return false;\n    }\n",
+    "replace": " return true;\n    }\n"
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "ROR",
+  "description": "line 23: '==' -> '!='",
+  "edits": [
+   {
+    "find": "current == 0) {\n  ",
+    "replace": "current != 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "CRP",
+  "description": "line 23: '0' -> '1'",
+  "edits": [
+   {
+    "find": "rent == 0) {\n    ",
+    "replace": "rent == 1) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "AOR",
+  "description": "line 36: '-' -> '+'",
+  "edits": [
+   {
+    "find": "apacity - current",
+    "replace": "apacity + current"
+   }
+  ]
+ }
+]

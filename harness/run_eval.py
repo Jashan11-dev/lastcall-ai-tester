@@ -23,13 +23,14 @@ def main():
     ap.add_argument("--conditions", nargs="*", default=common.CONDITIONS)
     ap.add_argument("--specs", nargs="*")
     ap.add_argument("--backend", choices=["junit", "shim"], default="junit")
+    ap.add_argument("--mutant-set", choices=["seeded", "auto"], default="seeded")
     ap.add_argument("--outputs-dir", default=str(common.AI_OUTPUTS),
                     help="folder containing <condition>/<run>/ replies (default ai_outputs)")
     ap.add_argument("--results-dir", default=str(common.RESULTS / "raw"))
     args = ap.parse_args()
 
     common.AI_OUTPUTS = type(common.AI_OUTPUTS)(args.outputs_dir)
-    specs = common.load_specs(args.specs)
+    specs = common.load_specs(args.specs, args.mutant_set)
     variants = {s.id: common.build_variants(s) for s in specs}
 
     runs = args.runs

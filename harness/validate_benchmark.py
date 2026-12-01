@@ -22,10 +22,11 @@ import common
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--backend", choices=["junit", "shim"], default="junit")
+    ap.add_argument("--mutant-set", choices=["seeded", "auto"], default="seeded")
     ap.add_argument("--specs", nargs="*")
     args = ap.parse_args()
 
-    specs = common.load_specs(args.specs)
+    specs = common.load_specs(args.specs, args.mutant_set)
     rows, problems = [], []
     for spec in specs:
         variants = common.build_variants(spec, rebuild=True)
@@ -52,7 +53,7 @@ def main():
               f"mutants killed={len(killed)}/{len(spec.mutants)}")
 
     common.RESULTS.mkdir(exist_ok=True)
-    out = common.RESULTS / "benchmark_validation.csv"
+    out = common.RESULTS / ("benchmark_validation.csv" if args.mutant_set == "seeded" else "oracle_vs_auto_mutants.csv")
     with out.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()

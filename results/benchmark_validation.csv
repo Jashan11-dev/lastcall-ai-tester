@@ -1,0 +1,16 @@
+spec,requirements,oracle_tests,oracle_pass_on_reference,mutants,mutants_killed_by_oracle
+S01_TabSplitter,6,6,True,3,3
+S02_TipCalculator,5,9,True,3,3
+S03_HappyHourPricer,5,9,True,3,3
+S04_LastCallPolicy,4,10,True,3,3
+S05_AgeVerifier,4,8,True,3,3
+S06_TipPool,5,8,True,3,3
+S07_DrinkTaxCalculator,5,7,True,3,3
+S08_PourCostCalculator,4,9,True,3,3
+S09_BlackjackHand,5,10,True,3,3
+S10_BlackjackPayout,5,9,True,3,3
+S11_ChipColorUp,5,6,True,3,3
+S12_ShiftPayCalculator,5,10,True,3,3
+S13_VenueCapacity,5,5,True,3,3
+S14_RoulettePayout,5,15,True,3,3
+S15_ParLevelOrdering,4,9,True,3,3

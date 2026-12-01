@@ -1,0 +1,519 @@
+[
+ {
+  "id": "A01",
+  "category": "ROR",
+  "description": "line 4: '<' -> '<='",
+  "edits": [
+   {
+    "find": "arCents < 0) {\n  ",
+    "replace": "arCents <= 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "ROR",
+  "description": "line 4: '<' -> '>'",
+  "edits": [
+   {
+    "find": "arCents < 0) {\n  ",
+    "replace": "arCents > 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "CRP",
+  "description": "line 4: '0' -> '1'",
+  "edits": [
+   {
+    "find": "Cents < 0) {\n    ",
+    "replace": "Cents < 1) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "ROR",
+  "description": "line 7: '<' -> '<='",
+  "edits": [
+   {
+    "find": "f (hour < 0 || ho",
+    "replace": "f (hour <= 0 || ho"
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "ROR",
+  "description": "line 7: '<' -> '>'",
+  "edits": [
+   {
+    "find": "f (hour < 0 || ho",
+    "replace": "f (hour > 0 || ho"
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "CRP",
+  "description": "line 7: '0' -> '1'",
+  "edits": [
+   {
+    "find": "(hour < 0 || hour",
+    "replace": "(hour < 1 || hour"
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "LCR",
+  "description": "line 7: '||' -> '&&'",
+  "edits": [
+   {
+    "find": "our < 0 || hour > ",
+    "replace": "our < 0 && hour > "
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "ROR",
+  "description": "line 7: '>' -> '>='",
+  "edits": [
+   {
+    "find": "|| hour > 23 || m",
+    "replace": "|| hour >= 23 || m"
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "ROR",
+  "description": "line 7: '>' -> '<'",
+  "edits": [
+   {
+    "find": "|| hour > 23 || m",
+    "replace": "|| hour < 23 || m"
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "CRP",
+  "description": "line 7: '23' -> '24'",
+  "edits": [
+   {
+    "find": " hour > 23 || minu",
+    "replace": " hour > 24 || minu"
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "CRP",
+  "description": "line 7: '23' -> '22'",
+  "edits": [
+   {
+    "find": " hour > 23 || minu",
+    "replace": " hour > 22 || minu"
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "category": "LCR",
+  "description": "line 7: '||' -> '&&'",
+  "edits": [
+   {
+    "find": "ur > 23 || minute ",
+    "replace": "ur > 23 && minute "
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "category": "ROR",
+  "description": "line 7: '<' -> '<='",
+  "edits": [
+   {
+    "find": " minute < 0 || mi",
+    "replace": " minute <= 0 || mi"
+   }
+  ]
+ },
+ {
+  "id": "A14",
+  "category": "ROR",
+  "description": "line 7: '<' -> '>'",
+  "edits": [
+   {
+    "find": " minute < 0 || mi",
+    "replace": " minute > 0 || mi"
+   }
+  ]
+ },
+ {
+  "id": "A15",
+  "category": "CRP",
+  "description": "line 7: '0' -> '1'",
+  "edits": [
+   {
+    "find": "inute < 0 || minu",
+    "replace": "inute < 1 || minu"
+   }
+  ]
+ },
+ {
+  "id": "A16",
+  "category": "LCR",
+  "description": "line 7: '||' -> '&&'",
+  "edits": [
+   {
+    "find": "ute < 0 || minute ",
+    "replace": "ute < 0 && minute "
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "category": "ROR",
+  "description": "line 7: '>' -> '>='",
+  "edits": [
+   {
+    "find": " minute > 59) {\n ",
+    "replace": " minute >= 59) {\n "
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "category": "ROR",
+  "description": "line 7: '>' -> '<'",
+  "edits": [
+   {
+    "find": " minute > 59) {\n ",
+    "replace": " minute < 59) {\n "
+   }
+  ]
+ },
+ {
+  "id": "A19",
+  "category": "CRP",
+  "description": "line 7: '59' -> '60'",
+  "edits": [
+   {
+    "find": "inute > 59) {\n    ",
+    "replace": "inute > 60) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A20",
+  "category": "CRP",
+  "description": "line 7: '59' -> '58'",
+  "edits": [
+   {
+    "find": "inute > 59) {\n    ",
+    "replace": "inute > 58) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A21",
+  "category": "AOR",
+  "description": "line 10: '*' -> '/'",
+  "edits": [
+   {
+    "find": " = hour * 60 + mi",
+    "replace": " = hour / 60 + mi"
+   }
+  ]
+ },
+ {
+  "id": "A22",
+  "category": "CRP",
+  "description": "line 10: '60' -> '61'",
+  "edits": [
+   {
+    "find": " hour * 60 + minut",
+    "replace": " hour * 61 + minut"
+   }
+  ]
+ },
+ {
+  "id": "A23",
+  "category": "CRP",
+  "description": "line 10: '60' -> '59'",
+  "edits": [
+   {
+    "find": " hour * 60 + minut",
+    "replace": " hour * 59 + minut"
+   }
+  ]
+ },
+ {
+  "id": "A24",
+  "category": "AOR",
+  "description": "line 10: '+' -> '-'",
+  "edits": [
+   {
+    "find": "ur * 60 + minute;",
+    "replace": "ur * 60 - minute;"
+   }
+  ]
+ },
+ {
+  "id": "A25",
+  "category": "ROR",
+  "description": "line 11: '>=' -> '>'",
+  "edits": [
+   {
+    "find": "teOfDay >= 15 * 60",
+    "replace": "teOfDay > 15 * 60"
+   }
+  ]
+ },
+ {
+  "id": "A26",
+  "category": "ROR",
+  "description": "line 11: '>=' -> '<'",
+  "edits": [
+   {
+    "find": "teOfDay >= 15 * 60",
+    "replace": "teOfDay < 15 * 60"
+   }
+  ]
+ },
+ {
+  "id": "A27",
+  "category": "CRP",
+  "description": "line 11: '15' -> '16'",
+  "edits": [
+   {
+    "find": "fDay >= 15 * 60 &&",
+    "replace": "fDay >= 16 * 60 &&"
+   }
+  ]
+ },
+ {
+  "id": "A28",
+  "category": "CRP",
+  "description": "line 11: '15' -> '14'",
+  "edits": [
+   {
+    "find": "fDay >= 15 * 60 &&",
+    "replace": "fDay >= 14 * 60 &&"
+   }
+  ]
+ },
+ {
+  "id": "A29",
+  "category": "AOR",
+  "description": "line 11: '*' -> '/'",
+  "edits": [
+   {
+    "find": "y >= 15 * 60 && m",
+    "replace": "y >= 15 / 60 && m"
+   }
+  ]
+ },
+ {
+  "id": "A30",
+  "category": "CRP",
+  "description": "line 11: '60' -> '61'",
+  "edits": [
+   {
+    "find": ">= 15 * 60 && minu",
+    "replace": ">= 15 * 61 && minu"
+   }
+  ]
+ },
+ {
+  "id": "A31",
+  "category": "CRP",
+  "description": "line 11: '60' -> '59'",
+  "edits": [
+   {
+    "find": ">= 15 * 60 && minu",
+    "replace": ">= 15 * 59 && minu"
+   }
+  ]
+ },
+ {
+  "id": "A32",
+  "category": "LCR",
+  "description": "line 11: '&&' -> '||'",
+  "edits": [
+   {
+    "find": "15 * 60 && minuteO",
+    "replace": "15 * 60 || minuteO"
+   }
+  ]
+ },
+ {
+  "id": "A33",
+  "category": "ROR",
+  "description": "line 11: '<' -> '<='",
+  "edits": [
+   {
+    "find": "teOfDay < 18 * 60",
+    "replace": "teOfDay <= 18 * 60"
+   }
+  ]
+ },
+ {
+  "id": "A34",
+  "category": "ROR",
+  "description": "line 11: '<' -> '>'",
+  "edits": [
+   {
+    "find": "teOfDay < 18 * 60",
+    "replace": "teOfDay > 18 * 60"
+   }
+  ]
+ },
+ {
+  "id": "A35",
+  "category": "CRP",
+  "description": "line 11: '18' -> '19'",
+  "edits": [
+   {
+    "find": "OfDay < 18 * 60;\n ",
+    "replace": "OfDay < 19 * 60;\n "
+   }
+  ]
+ },
+ {
+  "id": "A36",
+  "category": "CRP",
+  "description": "line 11: '18' -> '17'",
+  "edits": [
+   {
+    "find": "OfDay < 18 * 60;\n ",
+    "replace": "OfDay < 17 * 60;\n "
+   }
+  ]
+ },
+ {
+  "id": "A37",
+  "category": "AOR",
+  "description": "line 11: '*' -> '/'",
+  "edits": [
+   {
+    "find": "ay < 18 * 60;\n   ",
+    "replace": "ay < 18 / 60;\n   "
+   }
+  ]
+ },
+ {
+  "id": "A38",
+  "category": "CRP",
+  "description": "line 11: '60' -> '61'",
+  "edits": [
+   {
+    "find": " < 18 * 60;\n      ",
+    "replace": " < 18 * 61;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A39",
+  "category": "CRP",
+  "description": "line 11: '60' -> '59'",
+  "edits": [
+   {
+    "find": " < 18 * 60;\n      ",
+    "replace": " < 18 * 59;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A40",
+  "category": "UOI",
+  "description": "line 12: '!' -> '(removed)'",
+  "edits": [
+   {
+    "find": "    if (!happyHou",
+    "replace": "    if (happyHou"
+   }
+  ]
+ },
+ {
+  "id": "A41",
+  "category": "AOR",
+  "description": "line 15: '*' -> '/'",
+  "edits": [
+   {
+    "find": "arCents * 25 / 10",
+    "replace": "arCents / 25 / 10"
+   }
+  ]
+ },
+ {
+  "id": "A42",
+  "category": "CRP",
+  "description": "line 15: '25' -> '26'",
+  "edits": [
+   {
+    "find": "Cents * 25 / 100;\n",
+    "replace": "Cents * 26 / 100;\n"
+   }
+  ]
+ },
+ {
+  "id": "A43",
+  "category": "CRP",
+  "description": "line 15: '25' -> '24'",
+  "edits": [
+   {
+    "find": "Cents * 25 / 100;\n",
+    "replace": "Cents * 24 / 100;\n"
+   }
+  ]
+ },
+ {
+  "id": "A44",
+  "category": "AOR",
+  "description": "line 15: '/' -> '*'",
+  "edits": [
+   {
+    "find": "ts * 25 / 100;\n  ",
+    "replace": "ts * 25 * 100;\n  "
+   }
+  ]
+ },
+ {
+  "id": "A45",
+  "category": "CRP",
+  "description": "line 15: '100' -> '101'",
+  "edits": [
+   {
+    "find": " * 25 / 100;\n      ",
+    "replace": " * 25 / 101;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A46",
+  "category": "CRP",
+  "description": "line 15: '100' -> '99'",
+  "edits": [
+   {
+    "find": " * 25 / 100;\n      ",
+    "replace": " * 25 / 99;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A47",
+  "category": "AOR",
+  "description": "line 16: '-' -> '+'",
+  "edits": [
+   {
+    "find": "arCents - discoun",
+    "replace": "arCents + discoun"
+   }
+  ]
+ }
+]

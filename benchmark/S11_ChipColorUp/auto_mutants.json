@@ -1,0 +1,145 @@
+[
+ {
+  "id": "A01",
+  "category": "CRP",
+  "description": "line 5: '100' -> '101'",
+  "edits": [
+   {
+    "find": "IONS = {100, 25, 5,",
+    "replace": "IONS = {101, 25, 5,"
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "CRP",
+  "description": "line 5: '100' -> '99'",
+  "edits": [
+   {
+    "find": "IONS = {100, 25, 5,",
+    "replace": "IONS = {99, 25, 5,"
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "CRP",
+  "description": "line 5: '25' -> '26'",
+  "edits": [
+   {
+    "find": "= {100, 25, 5, 1};",
+    "replace": "= {100, 26, 5, 1};"
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "CRP",
+  "description": "line 5: '25' -> '24'",
+  "edits": [
+   {
+    "find": "= {100, 25, 5, 1};",
+    "replace": "= {100, 24, 5, 1};"
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "CRP",
+  "description": "line 5: '5' -> '6'",
+  "edits": [
+   {
+    "find": "00, 25, 5, 1};\n\n ",
+    "replace": "00, 25, 6, 1};\n\n "
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "CRP",
+  "description": "line 5: '5' -> '4'",
+  "edits": [
+   {
+    "find": "00, 25, 5, 1};\n\n ",
+    "replace": "00, 25, 4, 1};\n\n "
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "CRP",
+  "description": "line 5: '1' -> '2'",
+  "edits": [
+   {
+    "find": " 25, 5, 1};\n\n    ",
+    "replace": " 25, 5, 2};\n\n    "
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "CRP",
+  "description": "line 5: '1' -> '0'",
+  "edits": [
+   {
+    "find": " 25, 5, 1};\n\n    ",
+    "replace": " 25, 5, 0};\n\n    "
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "ROR",
+  "description": "line 9: '<' -> '<='",
+  "edits": [
+   {
+    "find": "Dollars < 0) {\n  ",
+    "replace": "Dollars <= 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "ROR",
+  "description": "line 9: '<' -> '>'",
+  "edits": [
+   {
+    "find": "Dollars < 0) {\n  ",
+    "replace": "Dollars > 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "CRP",
+  "description": "line 9: '0' -> '1'",
+  "edits": [
+   {
+    "find": "llars < 0) {\n    ",
+    "replace": "llars < 1) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "category": "AOR",
+  "description": "line 15: '/' -> '*'",
+  "edits": [
+   {
+    "find": "maining / d;\n    ",
+    "replace": "maining * d;\n    "
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "category": "AOR",
+  "description": "line 17: '*' -> '/'",
+  "edits": [
+   {
+    "find": "= count * d;\n    ",
+    "replace": "= count / d;\n    "
+   }
+  ]
+ }
+]

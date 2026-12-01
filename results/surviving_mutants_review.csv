@@ -1,0 +1,9 @@
+spec,mutant,verdict,reason,evidence
+S05_AgeVerifier,A14,equivalent,"Leap-year branch unreachable: birth year is a leap year, so birth year + 19 never is","fuzz: no difference in 200,000 inputs"
+S05_AgeVerifier,A15,equivalent,same unreachable branch,fuzz: no difference
+S05_AgeVerifier,A16,equivalent,same unreachable branch,fuzz: no difference
+S05_AgeVerifier,A17,equivalent,same unreachable branch,fuzz: no difference
+S06_TipPool,A20,NOT equivalent,Tie-break comparator broken; only visible when the sort uses its merge path (32+ employees),fuzz: difference found with 37 employees
+S08_PourCostCalculator,A05,equivalent,bottleMl = 0 is still rejected by the pourMl > bottleMl check,fuzz: no difference
+S12_ShiftPayCalculator,A37,equivalent,"differs only if numerator mod 120 = 59, which the pay arithmetic cannot produce",fuzz: no difference
+S15_ParLevelOrdering,A12,equivalent,"onHand == par gives shortfall 0, which returns 0 either way",fuzz: no difference

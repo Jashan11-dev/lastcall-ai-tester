@@ -1,0 +1,200 @@
+[
+ {
+  "id": "A01",
+  "category": "ROR",
+  "description": "line 4: '<' -> '<='",
+  "edits": [
+   {
+    "find": "(people < 1) {\n  ",
+    "replace": "(people <= 1) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "ROR",
+  "description": "line 4: '<' -> '>'",
+  "edits": [
+   {
+    "find": "(people < 1) {\n  ",
+    "replace": "(people > 1) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "CRP",
+  "description": "line 4: '1' -> '2'",
+  "edits": [
+   {
+    "find": "eople < 1) {\n    ",
+    "replace": "eople < 2) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "CRP",
+  "description": "line 4: '1' -> '0'",
+  "edits": [
+   {
+    "find": "eople < 1) {\n    ",
+    "replace": "eople < 0) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "ROR",
+  "description": "line 7: '<' -> '<='",
+  "edits": [
+   {
+    "find": "alCents < 0) {\n  ",
+    "replace": "alCents <= 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "ROR",
+  "description": "line 7: '<' -> '>'",
+  "edits": [
+   {
+    "find": "alCents < 0) {\n  ",
+    "replace": "alCents > 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "CRP",
+  "description": "line 7: '0' -> '1'",
+  "edits": [
+   {
+    "find": "Cents < 0) {\n    ",
+    "replace": "Cents < 1) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "AOR",
+  "description": "line 10: '/' -> '*'",
+  "edits": [
+   {
+    "find": "alCents / people;",
+    "replace": "alCents * people;"
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "AOR",
+  "description": "line 11: '%' -> '/'",
+  "edits": [
+   {
+    "find": "alCents % people;",
+    "replace": "alCents / people;"
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "CRP",
+  "description": "line 13: '0' -> '1'",
+  "edits": [
+   {
+    "find": "int i = 0; i < pe",
+    "replace": "int i = 1; i < pe"
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "ROR",
+  "description": "line 13: '<' -> '<='",
+  "edits": [
+   {
+    "find": " = 0; i < people;",
+    "replace": " = 0; i <= people;"
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "category": "ROR",
+  "description": "line 13: '<' -> '>'",
+  "edits": [
+   {
+    "find": " = 0; i < people;",
+    "replace": " = 0; i > people;"
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "category": "AOR",
+  "description": "line 14: '+' -> '-'",
+  "edits": [
+   {
+    "find": " = base + (i < le",
+    "replace": " = base - (i < le"
+   }
+  ]
+ },
+ {
+  "id": "A14",
+  "category": "ROR",
+  "description": "line 14: '<' -> '<='",
+  "edits": [
+   {
+    "find": "se + (i < leftove",
+    "replace": "se + (i <= leftove"
+   }
+  ]
+ },
+ {
+  "id": "A15",
+  "category": "ROR",
+  "description": "line 14: '<' -> '>'",
+  "edits": [
+   {
+    "find": "se + (i < leftove",
+    "replace": "se + (i > leftove"
+   }
+  ]
+ },
+ {
+  "id": "A16",
+  "category": "CRP",
+  "description": "line 14: '1' -> '2'",
+  "edits": [
+   {
+    "find": "tover ? 1 : 0);\n ",
+    "replace": "tover ? 2 : 0);\n "
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "category": "CRP",
+  "description": "line 14: '1' -> '0'",
+  "edits": [
+   {
+    "find": "tover ? 1 : 0);\n ",
+    "replace": "tover ? 0 : 0);\n "
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "category": "CRP",
+  "description": "line 14: '0' -> '1'",
+  "edits": [
+   {
+    "find": "r ? 1 : 0);\n     ",
+    "replace": "r ? 1 : 1);\n     "
+   }
+  ]
+ }
+]

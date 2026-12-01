@@ -1,0 +1,244 @@
+[
+ {
+  "id": "A01",
+  "category": "ROR",
+  "description": "line 4: '<=' -> '<'",
+  "edits": [
+   {
+    "find": "stCents <= 0 || bo",
+    "replace": "stCents < 0 || bo"
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "ROR",
+  "description": "line 4: '<=' -> '>'",
+  "edits": [
+   {
+    "find": "stCents <= 0 || bo",
+    "replace": "stCents > 0 || bo"
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "CRP",
+  "description": "line 4: '0' -> '1'",
+  "edits": [
+   {
+    "find": "ents <= 0 || bott",
+    "replace": "ents <= 1 || bott"
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "LCR",
+  "description": "line 4: '||' -> '&&'",
+  "edits": [
+   {
+    "find": "ts <= 0 || bottleM",
+    "replace": "ts <= 0 && bottleM"
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "ROR",
+  "description": "line 4: '<=' -> '<'",
+  "edits": [
+   {
+    "find": "ottleMl <= 0 || po",
+    "replace": "ottleMl < 0 || po"
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "ROR",
+  "description": "line 4: '<=' -> '>'",
+  "edits": [
+   {
+    "find": "ottleMl <= 0 || po",
+    "replace": "ottleMl > 0 || po"
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "CRP",
+  "description": "line 4: '0' -> '1'",
+  "edits": [
+   {
+    "find": "leMl <= 0 || pour",
+    "replace": "leMl <= 1 || pour"
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "LCR",
+  "description": "line 4: '||' -> '&&'",
+  "edits": [
+   {
+    "find": "Ml <= 0 || pourMl ",
+    "replace": "Ml <= 0 && pourMl "
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "ROR",
+  "description": "line 4: '<=' -> '<'",
+  "edits": [
+   {
+    "find": " pourMl <= 0) {\n  ",
+    "replace": " pourMl < 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "ROR",
+  "description": "line 4: '<=' -> '>'",
+  "edits": [
+   {
+    "find": " pourMl <= 0) {\n  ",
+    "replace": " pourMl > 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "CRP",
+  "description": "line 4: '0' -> '1'",
+  "edits": [
+   {
+    "find": "urMl <= 0) {\n    ",
+    "replace": "urMl <= 1) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "category": "ROR",
+  "description": "line 7: '>' -> '>='",
+  "edits": [
+   {
+    "find": "(pourMl > bottleM",
+    "replace": "(pourMl >= bottleM"
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "category": "ROR",
+  "description": "line 7: '>' -> '<'",
+  "edits": [
+   {
+    "find": "(pourMl > bottleM",
+    "replace": "(pourMl < bottleM"
+   }
+  ]
+ },
+ {
+  "id": "A14",
+  "category": "AOR",
+  "description": "line 10: '*' -> '/'",
+  "edits": [
+   {
+    "find": "stCents * pourMl;",
+    "replace": "stCents / pourMl;"
+   }
+  ]
+ },
+ {
+  "id": "A15",
+  "category": "AOR",
+  "description": "line 11: '*' -> '/'",
+  "edits": [
+   {
+    "find": "merator * 2 + bot",
+    "replace": "merator / 2 + bot"
+   }
+  ]
+ },
+ {
+  "id": "A16",
+  "category": "CRP",
+  "description": "line 11: '2' -> '3'",
+  "edits": [
+   {
+    "find": "rator * 2 + bottl",
+    "replace": "rator * 3 + bottl"
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "category": "CRP",
+  "description": "line 11: '2' -> '1'",
+  "edits": [
+   {
+    "find": "rator * 2 + bottl",
+    "replace": "rator * 1 + bottl"
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "category": "AOR",
+  "description": "line 11: '+' -> '-'",
+  "edits": [
+   {
+    "find": "tor * 2 + bottleM",
+    "replace": "tor * 2 - bottleM"
+   }
+  ]
+ },
+ {
+  "id": "A19",
+  "category": "AOR",
+  "description": "line 11: '/' -> '*'",
+  "edits": [
+   {
+    "find": "ttleMl) / (2L * b",
+    "replace": "ttleMl) * (2L * b"
+   }
+  ]
+ },
+ {
+  "id": "A20",
+  "category": "CRP",
+  "description": "line 11: '2L' -> '3L'",
+  "edits": [
+   {
+    "find": "eMl) / (2L * bottl",
+    "replace": "eMl) / (3L * bottl"
+   }
+  ]
+ },
+ {
+  "id": "A21",
+  "category": "CRP",
+  "description": "line 11: '2L' -> '1L'",
+  "edits": [
+   {
+    "find": "eMl) / (2L * bottl",
+    "replace": "eMl) / (1L * bottl"
+   }
+  ]
+ },
+ {
+  "id": "A22",
+  "category": "AOR",
+  "description": "line 11: '*' -> '/'",
+  "edits": [
+   {
+    "find": ") / (2L * bottleM",
+    "replace": ") / (2L / bottleM"
+   }
+  ]
+ }
+]

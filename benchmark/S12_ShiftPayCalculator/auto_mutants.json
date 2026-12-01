@@ -1,0 +1,453 @@
+[
+ {
+  "id": "A01",
+  "category": "ROR",
+  "description": "line 4: '<=' -> '<'",
+  "edits": [
+   {
+    "find": "teCents <= 0) {\n  ",
+    "replace": "teCents < 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "ROR",
+  "description": "line 4: '<=' -> '>'",
+  "edits": [
+   {
+    "find": "teCents <= 0) {\n  ",
+    "replace": "teCents > 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "CRP",
+  "description": "line 4: '0' -> '1'",
+  "edits": [
+   {
+    "find": "ents <= 0) {\n    ",
+    "replace": "ents <= 1) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "ROR",
+  "description": "line 7: '<' -> '<='",
+  "edits": [
+   {
+    "find": "sWorked < 0 || mi",
+    "replace": "sWorked <= 0 || mi"
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "ROR",
+  "description": "line 7: '<' -> '>'",
+  "edits": [
+   {
+    "find": "sWorked < 0 || mi",
+    "replace": "sWorked > 0 || mi"
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "CRP",
+  "description": "line 7: '0' -> '1'",
+  "edits": [
+   {
+    "find": "orked < 0 || minu",
+    "replace": "orked < 1 || minu"
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "LCR",
+  "description": "line 7: '||' -> '&&'",
+  "edits": [
+   {
+    "find": "ked < 0 || minutes",
+    "replace": "ked < 0 && minutes"
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "ROR",
+  "description": "line 7: '>' -> '>='",
+  "edits": [
+   {
+    "find": "sWorked > 1440) {",
+    "replace": "sWorked >= 1440) {"
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "ROR",
+  "description": "line 7: '>' -> '<'",
+  "edits": [
+   {
+    "find": "sWorked > 1440) {",
+    "replace": "sWorked < 1440) {"
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "CRP",
+  "description": "line 7: '1440' -> '1441'",
+  "edits": [
+   {
+    "find": "orked > 1440) {\n    ",
+    "replace": "orked > 1441) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "CRP",
+  "description": "line 7: '1440' -> '1439'",
+  "edits": [
+   {
+    "find": "orked > 1440) {\n    ",
+    "replace": "orked > 1439) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "category": "CRP",
+  "description": "line 10: '480' -> '481'",
+  "edits": [
+   {
+    "find": "Worked, 480);\n     ",
+    "replace": "Worked, 481);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "category": "CRP",
+  "description": "line 10: '480' -> '479'",
+  "edits": [
+   {
+    "find": "Worked, 480);\n     ",
+    "replace": "Worked, 479);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A14",
+  "category": "CRP",
+  "description": "line 11: '0' -> '1'",
+  "edits": [
+   {
+    "find": "ath.max(0, Math.m",
+    "replace": "ath.max(1, Math.m"
+   }
+  ]
+ },
+ {
+  "id": "A15",
+  "category": "CRP",
+  "description": "line 11: '720' -> '721'",
+  "edits": [
+   {
+    "find": "Worked, 720) - 480)",
+    "replace": "Worked, 721) - 480)"
+   }
+  ]
+ },
+ {
+  "id": "A16",
+  "category": "CRP",
+  "description": "line 11: '720' -> '719'",
+  "edits": [
+   {
+    "find": "Worked, 720) - 480)",
+    "replace": "Worked, 719) - 480)"
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "category": "AOR",
+  "description": "line 11: '-' -> '+'",
+  "edits": [
+   {
+    "find": "d, 720) - 480);\n ",
+    "replace": "d, 720) + 480);\n "
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "category": "CRP",
+  "description": "line 11: '480' -> '481'",
+  "edits": [
+   {
+    "find": " 720) - 480);\n     ",
+    "replace": " 720) - 481);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A19",
+  "category": "CRP",
+  "description": "line 11: '480' -> '479'",
+  "edits": [
+   {
+    "find": " 720) - 480);\n     ",
+    "replace": " 720) - 479);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A20",
+  "category": "CRP",
+  "description": "line 12: '0' -> '1'",
+  "edits": [
+   {
+    "find": "ath.max(0, minute",
+    "replace": "ath.max(1, minute"
+   }
+  ]
+ },
+ {
+  "id": "A21",
+  "category": "AOR",
+  "description": "line 12: '-' -> '+'",
+  "edits": [
+   {
+    "find": "sWorked - 720);\n ",
+    "replace": "sWorked + 720);\n "
+   }
+  ]
+ },
+ {
+  "id": "A22",
+  "category": "CRP",
+  "description": "line 12: '720' -> '721'",
+  "edits": [
+   {
+    "find": "orked - 720);\n     ",
+    "replace": "orked - 721);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A23",
+  "category": "CRP",
+  "description": "line 12: '720' -> '719'",
+  "edits": [
+   {
+    "find": "orked - 720);\n     ",
+    "replace": "orked - 719);\n     "
+   }
+  ]
+ },
+ {
+  "id": "A24",
+  "category": "AOR",
+  "description": "line 14: '*' -> '/'",
+  "edits": [
+   {
+    "find": "teCents * (2L * r",
+    "replace": "teCents / (2L * r"
+   }
+  ]
+ },
+ {
+  "id": "A25",
+  "category": "CRP",
+  "description": "line 14: '2L' -> '3L'",
+  "edits": [
+   {
+    "find": "ents * (2L * regul",
+    "replace": "ents * (3L * regul"
+   }
+  ]
+ },
+ {
+  "id": "A26",
+  "category": "CRP",
+  "description": "line 14: '2L' -> '1L'",
+  "edits": [
+   {
+    "find": "ents * (2L * regul",
+    "replace": "ents * (1L * regul"
+   }
+  ]
+ },
+ {
+  "id": "A27",
+  "category": "AOR",
+  "description": "line 14: '*' -> '/'",
+  "edits": [
+   {
+    "find": "s * (2L * regular",
+    "replace": "s * (2L / regular"
+   }
+  ]
+ },
+ {
+  "id": "A28",
+  "category": "AOR",
+  "description": "line 14: '+' -> '-'",
+  "edits": [
+   {
+    "find": "regular + 3L * ov",
+    "replace": "regular - 3L * ov"
+   }
+  ]
+ },
+ {
+  "id": "A29",
+  "category": "CRP",
+  "description": "line 14: '3L' -> '4L'",
+  "edits": [
+   {
+    "find": "gular + 3L * overt",
+    "replace": "gular + 4L * overt"
+   }
+  ]
+ },
+ {
+  "id": "A30",
+  "category": "CRP",
+  "description": "line 14: '3L' -> '2L'",
+  "edits": [
+   {
+    "find": "gular + 3L * overt",
+    "replace": "gular + 2L * overt"
+   }
+  ]
+ },
+ {
+  "id": "A31",
+  "category": "AOR",
+  "description": "line 14: '*' -> '/'",
+  "edits": [
+   {
+    "find": "ar + 3L * overtim",
+    "replace": "ar + 3L / overtim"
+   }
+  ]
+ },
+ {
+  "id": "A32",
+  "category": "AOR",
+  "description": "line 14: '+' -> '-'",
+  "edits": [
+   {
+    "find": "vertime + 4L * do",
+    "replace": "vertime - 4L * do"
+   }
+  ]
+ },
+ {
+  "id": "A33",
+  "category": "CRP",
+  "description": "line 14: '4L' -> '5L'",
+  "edits": [
+   {
+    "find": "rtime + 4L * doubl",
+    "replace": "rtime + 5L * doubl"
+   }
+  ]
+ },
+ {
+  "id": "A34",
+  "category": "CRP",
+  "description": "line 14: '4L' -> '3L'",
+  "edits": [
+   {
+    "find": "rtime + 4L * doubl",
+    "replace": "rtime + 3L * doubl"
+   }
+  ]
+ },
+ {
+  "id": "A35",
+  "category": "AOR",
+  "description": "line 14: '*' -> '/'",
+  "edits": [
+   {
+    "find": "me + 4L * doubleT",
+    "replace": "me + 4L / doubleT"
+   }
+  ]
+ },
+ {
+  "id": "A36",
+  "category": "AOR",
+  "description": "line 15: '+' -> '-'",
+  "edits": [
+   {
+    "find": "merator + 60) / 1",
+    "replace": "merator - 60) / 1"
+   }
+  ]
+ },
+ {
+  "id": "A37",
+  "category": "CRP",
+  "description": "line 15: '60' -> '61'",
+  "edits": [
+   {
+    "find": "rator + 60) / 120)",
+    "replace": "rator + 61) / 120)"
+   }
+  ]
+ },
+ {
+  "id": "A38",
+  "category": "CRP",
+  "description": "line 15: '60' -> '59'",
+  "edits": [
+   {
+    "find": "rator + 60) / 120)",
+    "replace": "rator + 59) / 120)"
+   }
+  ]
+ },
+ {
+  "id": "A39",
+  "category": "AOR",
+  "description": "line 15: '/' -> '*'",
+  "edits": [
+   {
+    "find": "r + 60) / 120);\n ",
+    "replace": "r + 60) * 120);\n "
+   }
+  ]
+ },
+ {
+  "id": "A40",
+  "category": "CRP",
+  "description": "line 15: '120' -> '121'",
+  "edits": [
+   {
+    "find": "+ 60) / 120);\n    }",
+    "replace": "+ 60) / 121);\n    }"
+   }
+  ]
+ },
+ {
+  "id": "A41",
+  "category": "CRP",
+  "description": "line 15: '120' -> '119'",
+  "edits": [
+   {
+    "find": "+ 60) / 120);\n    }",
+    "replace": "+ 60) / 119);\n    }"
+   }
+  ]
+ }
+]

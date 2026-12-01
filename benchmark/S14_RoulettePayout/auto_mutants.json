@@ -1,0 +1,497 @@
+[
+ {
+  "id": "A01",
+  "category": "ROR",
+  "description": "line 9: '==' -> '!='",
+  "edits": [
+   {
+    "find": "f (type == null) {",
+    "replace": "f (type != null) {"
+   }
+  ]
+ },
+ {
+  "id": "A02",
+  "category": "ROR",
+  "description": "line 12: '<' -> '<='",
+  "edits": [
+   {
+    "find": "gNumber < 0 || wi",
+    "replace": "gNumber <= 0 || wi"
+   }
+  ]
+ },
+ {
+  "id": "A03",
+  "category": "ROR",
+  "description": "line 12: '<' -> '>'",
+  "edits": [
+   {
+    "find": "gNumber < 0 || wi",
+    "replace": "gNumber > 0 || wi"
+   }
+  ]
+ },
+ {
+  "id": "A04",
+  "category": "CRP",
+  "description": "line 12: '0' -> '1'",
+  "edits": [
+   {
+    "find": "umber < 0 || winn",
+    "replace": "umber < 1 || winn"
+   }
+  ]
+ },
+ {
+  "id": "A05",
+  "category": "LCR",
+  "description": "line 12: '||' -> '&&'",
+  "edits": [
+   {
+    "find": "ber < 0 || winning",
+    "replace": "ber < 0 && winning"
+   }
+  ]
+ },
+ {
+  "id": "A06",
+  "category": "ROR",
+  "description": "line 12: '>' -> '>='",
+  "edits": [
+   {
+    "find": "gNumber > 36) {\n ",
+    "replace": "gNumber >= 36) {\n "
+   }
+  ]
+ },
+ {
+  "id": "A07",
+  "category": "ROR",
+  "description": "line 12: '>' -> '<'",
+  "edits": [
+   {
+    "find": "gNumber > 36) {\n ",
+    "replace": "gNumber < 36) {\n "
+   }
+  ]
+ },
+ {
+  "id": "A08",
+  "category": "CRP",
+  "description": "line 12: '36' -> '37'",
+  "edits": [
+   {
+    "find": "ingNumber > 36) {\n        ",
+    "replace": "ingNumber > 37) {\n        "
+   }
+  ]
+ },
+ {
+  "id": "A09",
+  "category": "CRP",
+  "description": "line 12: '36' -> '35'",
+  "edits": [
+   {
+    "find": "ingNumber > 36) {\n        ",
+    "replace": "ingNumber > 35) {\n        "
+   }
+  ]
+ },
+ {
+  "id": "A10",
+  "category": "ROR",
+  "description": "line 15: '<=' -> '<'",
+  "edits": [
+   {
+    "find": "etCents <= 0) {\n  ",
+    "replace": "etCents < 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A11",
+  "category": "ROR",
+  "description": "line 15: '<=' -> '>'",
+  "edits": [
+   {
+    "find": "etCents <= 0) {\n  ",
+    "replace": "etCents > 0) {\n  "
+   }
+  ]
+ },
+ {
+  "id": "A12",
+  "category": "CRP",
+  "description": "line 15: '0' -> '1'",
+  "edits": [
+   {
+    "find": "ents <= 0) {\n    ",
+    "replace": "ents <= 1) {\n    "
+   }
+  ]
+ },
+ {
+  "id": "A13",
+  "category": "ROR",
+  "description": "line 21: '<' -> '<='",
+  "edits": [
+   {
+    "find": "dNumber < 0 || pi",
+    "replace": "dNumber <= 0 || pi"
+   }
+  ]
+ },
+ {
+  "id": "A14",
+  "category": "ROR",
+  "description": "line 21: '<' -> '>'",
+  "edits": [
+   {
+    "find": "dNumber < 0 || pi",
+    "replace": "dNumber > 0 || pi"
+   }
+  ]
+ },
+ {
+  "id": "A15",
+  "category": "CRP",
+  "description": "line 21: '0' -> '1'",
+  "edits": [
+   {
+    "find": "umber < 0 || pick",
+    "replace": "umber < 1 || pick"
+   }
+  ]
+ },
+ {
+  "id": "A16",
+  "category": "LCR",
+  "description": "line 21: '||' -> '&&'",
+  "edits": [
+   {
+    "find": "ber < 0 || pickedN",
+    "replace": "ber < 0 && pickedN"
+   }
+  ]
+ },
+ {
+  "id": "A17",
+  "category": "ROR",
+  "description": "line 21: '>' -> '>='",
+  "edits": [
+   {
+    "find": "dNumber > 36) {\n ",
+    "replace": "dNumber >= 36) {\n "
+   }
+  ]
+ },
+ {
+  "id": "A18",
+  "category": "ROR",
+  "description": "line 21: '>' -> '<'",
+  "edits": [
+   {
+    "find": "dNumber > 36) {\n ",
+    "replace": "dNumber < 36) {\n "
+   }
+  ]
+ },
+ {
+  "id": "A19",
+  "category": "CRP",
+  "description": "line 21: '36' -> '37'",
+  "edits": [
+   {
+    "find": "kedNumber > 36) {\n        ",
+    "replace": "kedNumber > 37) {\n        "
+   }
+  ]
+ },
+ {
+  "id": "A20",
+  "category": "CRP",
+  "description": "line 21: '36' -> '35'",
+  "edits": [
+   {
+    "find": "kedNumber > 36) {\n        ",
+    "replace": "kedNumber > 35) {\n        "
+   }
+  ]
+ },
+ {
+  "id": "A21",
+  "category": "ROR",
+  "description": "line 24: '==' -> '!='",
+  "edits": [
+   {
+    "find": "gNumber == pickedN",
+    "replace": "gNumber != pickedN"
+   }
+  ]
+ },
+ {
+  "id": "A22",
+  "category": "AOR",
+  "description": "line 24: '*' -> '/'",
+  "edits": [
+   {
+    "find": "etCents * 35 : -b",
+    "replace": "etCents / 35 : -b"
+   }
+  ]
+ },
+ {
+  "id": "A23",
+  "category": "CRP",
+  "description": "line 24: '35' -> '36'",
+  "edits": [
+   {
+    "find": "Cents * 35 : -betC",
+    "replace": "Cents * 36 : -betC"
+   }
+  ]
+ },
+ {
+  "id": "A24",
+  "category": "CRP",
+  "description": "line 24: '35' -> '34'",
+  "edits": [
+   {
+    "find": "Cents * 35 : -betC",
+    "replace": "Cents * 34 : -betC"
+   }
+  ]
+ },
+ {
+  "id": "A25",
+  "category": "ROR",
+  "description": "line 26: '!=' -> '=='",
+  "edits": [
+   {
+    "find": "gNumber != 0 && RE",
+    "replace": "gNumber == 0 && RE"
+   }
+  ]
+ },
+ {
+  "id": "A26",
+  "category": "CRP",
+  "description": "line 26: '0' -> '1'",
+  "edits": [
+   {
+    "find": "mber != 0 && RED.",
+    "replace": "mber != 1 && RED."
+   }
+  ]
+ },
+ {
+  "id": "A27",
+  "category": "LCR",
+  "description": "line 26: '&&' -> '||'",
+  "edits": [
+   {
+    "find": "er != 0 && RED.con",
+    "replace": "er != 0 || RED.con"
+   }
+  ]
+ },
+ {
+  "id": "A28",
+  "category": "ROR",
+  "description": "line 29: '!=' -> '=='",
+  "edits": [
+   {
+    "find": "gNumber != 0 && !R",
+    "replace": "gNumber == 0 && !R"
+   }
+  ]
+ },
+ {
+  "id": "A29",
+  "category": "CRP",
+  "description": "line 29: '0' -> '1'",
+  "edits": [
+   {
+    "find": "mber != 0 && !RED",
+    "replace": "mber != 1 && !RED"
+   }
+  ]
+ },
+ {
+  "id": "A30",
+  "category": "LCR",
+  "description": "line 29: '&&' -> '||'",
+  "edits": [
+   {
+    "find": "er != 0 && !RED.co",
+    "replace": "er != 0 || !RED.co"
+   }
+  ]
+ },
+ {
+  "id": "A31",
+  "category": "UOI",
+  "description": "line 29: '!' -> '(removed)'",
+  "edits": [
+   {
+    "find": "!= 0 && !RED.cont",
+    "replace": "!= 0 && RED.cont"
+   }
+  ]
+ },
+ {
+  "id": "A32",
+  "category": "ROR",
+  "description": "line 32: '!=' -> '=='",
+  "edits": [
+   {
+    "find": "gNumber != 0 && wi",
+    "replace": "gNumber == 0 && wi"
+   }
+  ]
+ },
+ {
+  "id": "A33",
+  "category": "CRP",
+  "description": "line 32: '0' -> '1'",
+  "edits": [
+   {
+    "find": "mber != 0 && winn",
+    "replace": "mber != 1 && winn"
+   }
+  ]
+ },
+ {
+  "id": "A34",
+  "category": "LCR",
+  "description": "line 32: '&&' -> '||'",
+  "edits": [
+   {
+    "find": "er != 0 && winning",
+    "replace": "er != 0 || winning"
+   }
+  ]
+ },
+ {
+  "id": "A35",
+  "category": "AOR",
+  "description": "line 32: '%' -> '/'",
+  "edits": [
+   {
+    "find": "gNumber % 2 == 0;",
+    "replace": "gNumber / 2 == 0;"
+   }
+  ]
+ },
+ {
+  "id": "A36",
+  "category": "CRP",
+  "description": "line 32: '2' -> '3'",
+  "edits": [
+   {
+    "find": "umber % 2 == 0;\n ",
+    "replace": "umber % 3 == 0;\n "
+   }
+  ]
+ },
+ {
+  "id": "A37",
+  "category": "CRP",
+  "description": "line 32: '2' -> '1'",
+  "edits": [
+   {
+    "find": "umber % 2 == 0;\n ",
+    "replace": "umber % 1 == 0;\n "
+   }
+  ]
+ },
+ {
+  "id": "A38",
+  "category": "ROR",
+  "description": "line 32: '==' -> '!='",
+  "edits": [
+   {
+    "find": "ber % 2 == 0;\n    ",
+    "replace": "ber % 2 != 0;\n    "
+   }
+  ]
+ },
+ {
+  "id": "A39",
+  "category": "CRP",
+  "description": "line 32: '0' -> '1'",
+  "edits": [
+   {
+    "find": " % 2 == 0;\n      ",
+    "replace": " % 2 == 1;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A40",
+  "category": "AOR",
+  "description": "line 35: '%' -> '/'",
+  "edits": [
+   {
+    "find": "gNumber % 2 == 1;",
+    "replace": "gNumber / 2 == 1;"
+   }
+  ]
+ },
+ {
+  "id": "A41",
+  "category": "CRP",
+  "description": "line 35: '2' -> '3'",
+  "edits": [
+   {
+    "find": "umber % 2 == 1;\n ",
+    "replace": "umber % 3 == 1;\n "
+   }
+  ]
+ },
+ {
+  "id": "A42",
+  "category": "CRP",
+  "description": "line 35: '2' -> '1'",
+  "edits": [
+   {
+    "find": "umber % 2 == 1;\n ",
+    "replace": "umber % 1 == 1;\n "
+   }
+  ]
+ },
+ {
+  "id": "A43",
+  "category": "ROR",
+  "description": "line 35: '==' -> '!='",
+  "edits": [
+   {
+    "find": "ber % 2 == 1;\n    ",
+    "replace": "ber % 2 != 1;\n    "
+   }
+  ]
+ },
+ {
+  "id": "A44",
+  "category": "CRP",
+  "description": "line 35: '1' -> '2'",
+  "edits": [
+   {
+    "find": " % 2 == 1;\n      ",
+    "replace": " % 2 == 2;\n      "
+   }
+  ]
+ },
+ {
+  "id": "A45",
+  "category": "CRP",
+  "description": "line 35: '1' -> '0'",
+  "edits": [
+   {
+    "find": " % 2 == 1;\n      ",
+    "replace": " % 2 == 0;\n      "
+   }
+  ]
+ }
+]
