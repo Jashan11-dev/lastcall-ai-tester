@@ -6,7 +6,7 @@ COMP 3520 Software Engineering, Assignment 4 (Research and Implementation), Thom
 *without seeing the implementation*, does a structured requirement-to-test checklist prompt detect
 more seeded faults, and raise fewer false alarms on correct code, than a general test-writing prompt?
 
-**Team:** Jashan Noor Singh (T00721748), `<Teammate name (ID)>` · Team `<XX>`
+**Author:** Jashan Noor Singh (T00721748), individual submission.
 
 ---
 
@@ -98,6 +98,15 @@ The benchmark is small and was written by the authors. Seeded faults may not rep
 defects. Results depend on the model, its version and the date. Prompt wording matters. Fault
 detection is not the same as test quality, and passing tests do not prove correctness. Read
 `docs/benchmark_overview.md` for the full fault list.
+
+## How the AI test suites were generated (run1)
+
+Each of the 30 prompts was given to a **separate, freshly started Claude subagent** (Claude Opus 5.5,
+Anthropic; 1 December 2026). Each subagent was only allowed to read its one prompt file and write
+its reply; it never saw the implementations, seeded faults or oracle tests. This is equivalent to
+pasting each prompt into a new chat. Replies are stored unedited in `ai_outputs/<condition>/run1/`.
+Because the same model family also helped build the benchmark and harness, this is listed as a
+threat to validity.
 
 ## AI use disclosure
 
