@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "boundary", "description": "18:00 is treated as happy hour (end boundary inclusive, violates R1).",
+   "edits": [{"find": "minuteOfDay < 18 * 60", "replace": "minuteOfDay <= 18 * 60"}]},
+  {"id": "M2", "category": "boundary", "description": "15:00 is not treated as happy hour (start boundary exclusive, violates R1).",
+   "edits": [{"find": "minuteOfDay >= 15 * 60", "replace": "minuteOfDay > 15 * 60"}]},
+  {"id": "M3", "category": "wrong-logic", "description": "Applies a 20% discount instead of 25% (violates R2).",
+   "edits": [{"find": "regularCents * 25 / 100", "replace": "regularCents * 20 / 100"}]}
+]

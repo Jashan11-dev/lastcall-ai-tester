@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "rounding", "description": "Rounds the shortfall DOWN to whole cases (violates R2).",
+   "edits": [{"find": "(deficit + caseSize - 1) / caseSize", "replace": "deficit / caseSize"}]},
+  {"id": "M2", "category": "wrong-logic", "description": "Ignores case size and orders the exact shortfall (violates R2/R3).",
+   "edits": [{"find": "return cases * caseSize;", "replace": "return deficit;"}]},
+  {"id": "M3", "category": "missing-validation", "description": "Negative onHand is accepted (violates R4).",
+   "edits": [{"find": "if (onHand < 0 || parLevel < 0) {", "replace": "if (parLevel < 0) {"}]}
+]

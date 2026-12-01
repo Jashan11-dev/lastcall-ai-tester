@@ -1,0 +1,42 @@
+You will be given a specification and a Java API. You will NOT see the implementation.
+
+Write JUnit 5 tests for `HappyHourPricerImpl`. Before writing, work through this checklist and make sure the test class covers every item that applies:
+
+1. Requirements: write at least one test for every numbered requirement (R1, R2, ...) and put the requirement ID in the test method name or a comment.
+2. Examples: turn every example in the specification into an exact assertion.
+3. Boundaries: test values exactly at each boundary, one step inside and one step outside (range limits, start/end times, thresholds).
+4. Invalid input: test every invalid input the specification mentions using assertThrows with the exact exception type.
+5. Special values: test zero, empty, null, single-element and maximum cases that the specification mentions.
+6. Rounding and arithmetic: where the specification describes rounding, choose inputs where the rounding direction changes the answer (exact halves, values just above and below .5).
+7. State and sequences: for classes with state, test sequences of calls and check the state after each step, including after a rejected operation.
+8. Specification only: work out every expected value by hand from the specification. Do not assume behaviour the specification does not state.
+9. One behaviour per test, with a descriptive test name.
+
+Output rules:
+- Return exactly one complete Java file inside a single ```java code block.
+- Name the test class `HappyHourPricerTest`.
+- Use only JUnit 5 (org.junit.jupiter.api.* and org.junit.jupiter.params.*) and the Java standard library. Do not use Mockito, AssertJ or Hamcrest.
+- Do not add a package declaration.
+- Do not implement or redefine the interface, the enums or `HappyHourPricerImpl`. Create the object under test with `new HappyHourPricerImpl(...)`.
+
+=== SPECIFICATION ===
+# S03 · Happy Hour Pricer
+
+**Context.** Drinks are discounted during happy hour. All amounts are integer cents; time is a 24-hour clock.
+
+**Class under test.** `HappyHourPricerImpl` — public class with a public no-argument constructor, implementing the `HappyHourPricer` interface below. All classes are in the default package (no package declaration).
+
+**Method.** `int priceCents(int regularCents, int hour, int minute)`
+
+**Requirements**
+- **R1** Happy hour starts at 15:00 (inclusive) and ends at 18:00 (exclusive): 15:00 and 17:59 are happy hour, 14:59 and 18:00 are not.
+- **R2** During happy hour the price is 25% off: discount = `regularCents * 25 / 100` using integer division (rounded down), price = `regularCents - discount`. Example: 999 → discount 249 → price 750.
+- **R3** Outside happy hour, return `regularCents` unchanged.
+- **R4** `hour` must be 0–23 and `minute` 0–59; otherwise throw `IllegalArgumentException`.
+- **R5** If `regularCents` is negative, throw `IllegalArgumentException`. 0 is allowed.
+=== JAVA API ===
+// File: HappyHourPricer.java
+/** Prices a drink depending on whether it is happy hour. Amounts are in cents. */
+public interface HappyHourPricer {
+    int priceCents(int regularCents, int hour, int minute);
+}

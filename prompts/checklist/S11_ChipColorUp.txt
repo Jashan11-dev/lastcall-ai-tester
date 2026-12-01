@@ -1,0 +1,44 @@
+You will be given a specification and a Java API. You will NOT see the implementation.
+
+Write JUnit 5 tests for `ChipColorUpImpl`. Before writing, work through this checklist and make sure the test class covers every item that applies:
+
+1. Requirements: write at least one test for every numbered requirement (R1, R2, ...) and put the requirement ID in the test method name or a comment.
+2. Examples: turn every example in the specification into an exact assertion.
+3. Boundaries: test values exactly at each boundary, one step inside and one step outside (range limits, start/end times, thresholds).
+4. Invalid input: test every invalid input the specification mentions using assertThrows with the exact exception type.
+5. Special values: test zero, empty, null, single-element and maximum cases that the specification mentions.
+6. Rounding and arithmetic: where the specification describes rounding, choose inputs where the rounding direction changes the answer (exact halves, values just above and below .5).
+7. State and sequences: for classes with state, test sequences of calls and check the state after each step, including after a rejected operation.
+8. Specification only: work out every expected value by hand from the specification. Do not assume behaviour the specification does not state.
+9. One behaviour per test, with a descriptive test name.
+
+Output rules:
+- Return exactly one complete Java file inside a single ```java code block.
+- Name the test class `ChipColorUpTest`.
+- Use only JUnit 5 (org.junit.jupiter.api.* and org.junit.jupiter.params.*) and the Java standard library. Do not use Mockito, AssertJ or Hamcrest.
+- Do not add a package declaration.
+- Do not implement or redefine the interface, the enums or `ChipColorUpImpl`. Create the object under test with `new ChipColorUpImpl(...)`.
+
+=== SPECIFICATION ===
+# S11 · Chip Colour-Up
+
+**Context.** When a player leaves a table, the dealer "colours up" their chips into the fewest chips possible. Chip values are $100, $25, $5 and $1. Amounts here are whole dollars.
+
+**Class under test.** `ChipColorUpImpl` — public class with a public no-argument constructor, implementing the `ChipColorUp` interface below. All classes are in the default package (no package declaration).
+
+**Method.** `Map<Integer, Integer> colorUp(int amountDollars)` — keys are chip values in dollars, values are chip counts.
+
+**Requirements**
+- **R1** Uses the fewest chips: take as many $100 chips as possible, then $25, then $5, then $1. Example: 137 → {100: 1, 25: 1, 5: 2, 1: 2}.
+- **R2** The returned map always contains exactly the four keys 100, 25, 5 and 1, including keys whose count is 0.
+- **R3** Iterating over the map gives the keys in descending order: 100, 25, 5, 1.
+- **R4** An amount of 0 returns all four keys with count 0.
+- **R5** If `amountDollars` is negative, throw `IllegalArgumentException`.
+=== JAVA API ===
+// File: ChipColorUp.java
+import java.util.Map;
+
+/** Converts a dollar amount into the fewest casino chips ($100, $25, $5, $1). */
+public interface ChipColorUp {
+    Map<Integer, Integer> colorUp(int amountDollars);
+}

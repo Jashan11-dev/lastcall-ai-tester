@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "wrong-logic", "description": "Leftover cents go to the LAST persons instead of the first (violates R3).",
+   "edits": [{"find": "(i < leftover ? 1 : 0)", "replace": "(i >= people - leftover ? 1 : 0)"}]},
+  {"id": "M2", "category": "rounding", "description": "Leftover cents are dropped, so shares do not sum to the total (violates R2/R3).",
+   "edits": [{"find": "(i < leftover ? 1 : 0)", "replace": "0"}]},
+  {"id": "M3", "category": "missing-validation", "description": "Negative totals are accepted instead of rejected (violates R6).",
+   "edits": [{"find": "if (totalCents < 0) {", "replace": "if (false) {"}]}
+]

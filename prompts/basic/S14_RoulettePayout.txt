@@ -1,0 +1,36 @@
+You will be given a specification and a Java API. You will NOT see the implementation.
+
+Write JUnit 5 tests for `RoulettePayoutImpl`.
+
+Output rules:
+- Return exactly one complete Java file inside a single ```java code block.
+- Name the test class `RoulettePayoutTest`.
+- Use only JUnit 5 (org.junit.jupiter.api.* and org.junit.jupiter.params.*) and the Java standard library. Do not use Mockito, AssertJ or Hamcrest.
+- Do not add a package declaration.
+- Do not implement or redefine the interface, the enums or `RoulettePayoutImpl`. Create the object under test with `new RoulettePayoutImpl(...)`.
+
+=== SPECIFICATION ===
+# S14 · Roulette Payout
+
+**Context.** A single-zero (European) roulette wheel has numbers 0–36. The result is the player's **net** gain (positive) or loss (negative) in integer cents.
+
+**Class under test.** `RoulettePayoutImpl` — public class with a public no-argument constructor, implementing the `RoulettePayout` interface below. The `BetType` enum is also provided. All classes are in the default package (no package declaration).
+
+**Method.** `int netResultCents(BetType type, int pickedNumber, int winningNumber, int betCents)`
+
+**Requirements**
+- **R1** `STRAIGHT`: wins if `winningNumber == pickedNumber` and pays 35:1 (net = +35 × bet); otherwise net = −bet. For `STRAIGHT`, `pickedNumber` must be 0–36, otherwise throw `IllegalArgumentException`. For the other bet types `pickedNumber` is ignored.
+- **R2** The red numbers are exactly: 1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34, 36. Every other non-zero number is black.
+- **R3** `RED`, `BLACK`, `EVEN` and `ODD` pay 1:1 (net = +bet) on a win and net = −bet on a loss.
+- **R4** 0 is neither red, black, even nor odd: `RED`, `BLACK`, `EVEN` and `ODD` all lose when 0 comes up.
+- **R5** Throw `IllegalArgumentException` if `type` is null, if `winningNumber` is outside 0–36, or if `betCents` is 0 or negative.
+=== JAVA API ===
+// File: BetType.java
+/** Supported roulette bets. */
+public enum BetType { STRAIGHT, RED, BLACK, EVEN, ODD }
+
+// File: RoulettePayout.java
+/** Settles a single-zero roulette bet. Returns the player's net result in cents. */
+public interface RoulettePayout {
+    int netResultCents(BetType type, int pickedNumber, int winningNumber, int betCents);
+}

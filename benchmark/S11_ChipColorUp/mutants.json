@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "wrong-logic", "description": "No $1 chips: the remainder under $5 is dropped and key 1 is missing (violates R1/R2).",
+   "edits": [{"find": "{100, 25, 5, 1}", "replace": "{100, 25, 5}"}]},
+  {"id": "M2", "category": "wrong-logic", "description": "Chip values with a count of 0 are left out of the map (violates R2/R4).",
+   "edits": [{"find": "chips.put(d, count);", "replace": "if (count > 0) {\n                chips.put(d, count);\n            }"}]},
+  {"id": "M3", "category": "wrong-logic", "description": "The $25 chip is skipped, so the result does not use the fewest chips (violates R1/R2).",
+   "edits": [{"find": "{100, 25, 5, 1}", "replace": "{100, 5, 1}"}]}
+]

@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "boundary", "description": "Admits one guest over capacity (violates R2).",
+   "edits": [{"find": "if (current < maxCapacity) {", "replace": "if (current <= maxCapacity) {"}]},
+  {"id": "M2", "category": "missing-validation", "description": "leave() on an empty venue makes the count negative instead of throwing (violates R3).",
+   "edits": [{"find": "if (current == 0) {", "replace": "if (current < 0) {"}]},
+  {"id": "M3", "category": "boundary", "description": "Constructor accepts a capacity of 0 (violates R1).",
+   "edits": [{"find": "if (maxCapacity < 1) {", "replace": "if (maxCapacity < 0) {"}]}
+]

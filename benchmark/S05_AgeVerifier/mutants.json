@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "wrong-logic", "description": "Uses 18 as the legal age instead of 19 (violates R1).",
+   "edits": [{"find": "birthDate.plusYears(19)", "replace": "birthDate.plusYears(18)"}]},
+  {"id": "M2", "category": "boundary", "description": "The 19th birthday itself is not counted as of age (violates R1).",
+   "edits": [{"find": "return !today.isBefore(nineteenth);", "replace": "return today.isAfter(nineteenth);"}]},
+  {"id": "M3", "category": "wrong-logic", "description": "Feb 29 birthdays roll to Feb 28 in non-leap years instead of Mar 1 (violates R2).",
+   "edits": [{"find": "LocalDate.of(year, 3, 1)", "replace": "LocalDate.of(year, 2, 28)"}]}
+]

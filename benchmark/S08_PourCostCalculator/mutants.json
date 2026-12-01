@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "rounding", "description": "Divides cost by volume first (integer division), losing precision (violates R1).",
+   "edits": [{"find": "return (int) ((numerator * 2 + bottleMl) / (2L * bottleMl));", "replace": "return (bottleCostCents / bottleMl) * pourMl;"}]},
+  {"id": "M2", "category": "missing-validation", "description": "Pours larger than the bottle are accepted (violates R4).",
+   "edits": [{"find": "if (pourMl > bottleMl) {", "replace": "if (false) {"}]},
+  {"id": "M3", "category": "boundary", "description": "A bottle cost of 0 is accepted (violates R3).",
+   "edits": [{"find": "bottleCostCents <= 0 ||", "replace": "bottleCostCents < 0 ||"}]}
+]

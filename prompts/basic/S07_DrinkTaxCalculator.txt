@@ -1,0 +1,32 @@
+You will be given a specification and a Java API. You will NOT see the implementation.
+
+Write JUnit 5 tests for `DrinkTaxCalculatorImpl`.
+
+Output rules:
+- Return exactly one complete Java file inside a single ```java code block.
+- Name the test class `DrinkTaxCalculatorTest`.
+- Use only JUnit 5 (org.junit.jupiter.api.* and org.junit.jupiter.params.*) and the Java standard library. Do not use Mockito, AssertJ or Hamcrest.
+- Do not add a package declaration.
+- Do not implement or redefine the interface, the enums or `DrinkTaxCalculatorImpl`. Create the object under test with `new DrinkTaxCalculatorImpl(...)`.
+
+=== SPECIFICATION ===
+# S07 · Drink Tax Calculator
+
+**Context.** In a BC restaurant, GST applies to everything and PST applies to alcohol. All amounts are integer cents.
+
+**Class under test.** `DrinkTaxCalculatorImpl` — public class with a public no-argument constructor, implementing the `DrinkTaxCalculator` interface below. All classes are in the default package (no package declaration).
+
+**Method.** `int totalCents(int subtotalCents, boolean alcoholic)`
+
+**Requirements**
+- **R1** GST is 5% of the subtotal and applies to every item.
+- **R2** PST is 10% of the subtotal and applies **only** when `alcoholic` is true.
+- **R3** Each tax is calculated and rounded **separately** to the nearest cent, with exact halves rounding up. Example: alcoholic 875 → GST 43.75 → 44, PST 87.5 → 88, total 1007.
+- **R4** Returns subtotal + GST + PST. A subtotal of 0 returns 0.
+- **R5** If `subtotalCents` is negative, throw `IllegalArgumentException`.
+=== JAVA API ===
+// File: DrinkTaxCalculator.java
+/** Adds BC GST and (for alcohol) PST to a subtotal. Amounts are in cents. */
+public interface DrinkTaxCalculator {
+    int totalCents(int subtotalCents, boolean alcoholic);
+}

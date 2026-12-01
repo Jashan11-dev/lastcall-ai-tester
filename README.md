@@ -1,0 +1,107 @@
+# Last Call: Can AI Write Tests from Specifications Alone?
+
+COMP 3520 Software Engineering, Assignment 4 (Research and Implementation), Thompson Rivers University.
+
+**Research question.** When an AI assistant generates JUnit 5 tests from a written specification
+*without seeing the implementation*, does a structured requirement-to-test checklist prompt detect
+more seeded faults, and raise fewer false alarms on correct code, than a general test-writing prompt?
+
+**Team:** Jashan Noor Singh (T00721748), `<Teammate name (ID)>` · Team `<XX>`
+
+---
+
+## How the experiment works
+
+```
+spec.md + Java interface ──► prompt (basic | checklist) ──► AI (fresh chat) ──► JUnit test file
+                                                                                    │
+                     reference implementation (correct) ◄──── run every test ───────┤
+                     3 seeded-fault implementations    ◄──── run every test ───────┘
+```
+
+* **Benchmark (`benchmark/`)**: 15 small Java components from bar and casino operations
+  (tab splitting, tip pooling, BC liquor tax, last call, Serving It Right age check, blackjack
+  and roulette payouts, chip colour-up, BC daily overtime, venue capacity, par-level ordering…).
+  Each has a specification with numbered requirements (R1…Rn), a Java API, a correct reference
+  implementation, **3 seeded faults** (45 in total) defined as source patches in `mutants.json`,
+  and a hidden **oracle** test suite.
+* **Ground truth is independent of the AI.** The faults and their expected behaviour come from the
+  specification. `validate_benchmark.py` proves that the oracle suite passes on every reference
+  implementation and detects all 45 faults, so none is an equivalent (undetectable) mutant.
+  The AI never sees implementations, faults or oracle tests.
+* **Conditions.** Both prompts contain identical output rules, specification and API. The
+  `checklist` prompt adds a 9-item requirement-to-test checklist (requirements, examples,
+  boundaries, invalid input, special values, rounding, state, spec-only expectations).
+  See `prompts/`.
+* **Measurements** (per suite, then aggregated per condition):
+  * compilation success (no manual fixes)
+  * number of tests
+  * **false alarms**: tests that fail on the correct reference implementation
+  * **faults detected**: a fault counts as detected only if a test that *passes on the
+    reference* fails on the faulty version ("clean" kill), so wrong assertions cannot detect
+    faults by accident; raw kills are also reported
+  * detection by fault category (boundary / rounding / wrong-logic / missing-validation)
+  * paired basic-vs-checklist comparison on the same faults with an exact sign (McNemar) test
+  * requirement coverage, rated manually and independently by both team members (Cohen's kappa)
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `benchmark/Sxx_*/` | `spec.md`, `api/`, `reference/`, `mutants.json`, `oracle/` |
+| `prompts/basic`, `prompts/checklist` | The exact prompts sent to the AI (generated) |
+| `ai_outputs/<condition>/<run>/` | Unedited AI replies, plus `ai_outputs/run_log.csv` (model, date, collector) |
+| `harness/` | Python scripts: prompt builder, collector, evaluator, analysis, validators |
+| `results/` | `benchmark_validation.csv`, `raw/` (per-suite and per-fault CSVs, details JSON), `summary.md` |
+| `docs/benchmark_overview.md` | Spec list and full seeded-fault catalogue |
+| `devtools/junit-shim/` | Dev-only JUnit stand-in (see its README); **not used for the experiment** |
+
+## Requirements
+
+* JDK 17 or newer (`javac`, `java` on PATH). Tested with OpenJDK 21.
+* Python 3.9 or newer (standard library only, no pip packages).
+* Internet access once, to download the JUnit 5 console launcher (`./setup.sh`).
+* macOS for the clipboard helper in `collect.py` (optional; replies can be saved manually).
+
+## Reproducing the results
+
+```bash
+./setup.sh                                   # downloads lib/junit-platform-console-standalone.jar
+python3 harness/validate_benchmark.py        # all 15 oracles pass, 45/45 faults detectable
+python3 harness/selftest.py                  # pipeline self-test on synthetic fixtures
+python3 harness/run_eval.py                  # evaluates every reply in ai_outputs/
+python3 harness/analyze.py                   # writes results/summary.md
+```
+
+`make all` runs validate, evaluate and analyze. Everything is deterministic given the saved AI replies.
+
+## Collecting AI replies (data collection protocol)
+
+1. `python3 harness/build_prompts.py` (prompts are already committed; this only regenerates them).
+2. Use **one model for the whole run** and record its exact name. Turn off chat memory and
+   custom instructions. Use a **new chat for every prompt** so earlier answers cannot leak.
+3. Run the helper. It copies each prompt to the clipboard, then saves your copied reply
+   unedited, alternating conditions so neither one always goes first:
+   ```bash
+   python3 harness/collect.py --run run1 --model "ChatGPT GPT-5 (free tier)" --collector "Jashan"
+   ```
+   Without macOS, paste each `prompts/<condition>/<Spec>.txt` into a new chat and save the full
+   reply as `ai_outputs/<condition>/run1/<Spec>.md`.
+4. **Never edit replies.** Code that does not compile counts as a failure. Any re-try or problem
+   goes in the notes of `ai_outputs/run_log.csv` and must be reported in the paper.
+5. Optional: repeat as `run2` (and `run3`) to measure how much the AI's answers vary between
+   runs, or use a second model as a separate run.
+
+## Threats to validity (summary)
+
+The benchmark is small and was written by the authors. Seeded faults may not represent real
+defects. Results depend on the model, its version and the date. Prompt wording matters. Fault
+detection is not the same as test quality, and passing tests do not prove correctness. Read
+`docs/benchmark_overview.md` for the full fault list.
+
+## AI use disclosure
+
+AI assistance (Claude, Anthropic) was used to help design the benchmark, write the harness
+scripts and draft documentation. All code was reviewed, run and verified by the authors. The
+AI-generated **tests under study** were produced separately in fresh chats by the model recorded
+in `ai_outputs/run_log.csv`.

@@ -1,0 +1,35 @@
+You will be given a specification and a Java API. You will NOT see the implementation.
+
+Write JUnit 5 tests for `LastCallPolicyImpl`.
+
+Output rules:
+- Return exactly one complete Java file inside a single ```java code block.
+- Name the test class `LastCallPolicyTest`.
+- Use only JUnit 5 (org.junit.jupiter.api.* and org.junit.jupiter.params.*) and the Java standard library. Do not use Mockito, AssertJ or Hamcrest.
+- Do not add a package declaration.
+- Do not implement or redefine the interface, the enums or `LastCallPolicyImpl`. Create the object under test with `new LastCallPolicyImpl(...)`.
+
+=== SPECIFICATION ===
+# S04 · Last Call Policy
+
+**Context.** The bar's liquor service status depends on the time of night. Time is a 24-hour clock and the service window crosses midnight.
+
+**Class under test.** `LastCallPolicyImpl` — public class with a public no-argument constructor, implementing the `LastCallPolicy` interface below. The `ServiceStatus` enum is also provided. All classes are in the default package (no package declaration).
+
+**Method.** `ServiceStatus statusAt(int hour, int minute)`
+
+**Requirements**
+- **R1** `OPEN` from 11:00 (inclusive) through 00:29, crossing midnight (so 23:59 and 00:00 are `OPEN`).
+- **R2** `LAST_CALL` from 00:30 through 00:59.
+- **R3** `CLOSED` from 01:00 through 10:59.
+- **R4** `hour` must be 0–23 and `minute` 0–59; otherwise throw `IllegalArgumentException`.
+=== JAVA API ===
+// File: LastCallPolicy.java
+/** Decides liquor service status for a time of day. */
+public interface LastCallPolicy {
+    ServiceStatus statusAt(int hour, int minute);
+}
+
+// File: ServiceStatus.java
+/** Liquor service status. */
+public enum ServiceStatus { OPEN, LAST_CALL, CLOSED }

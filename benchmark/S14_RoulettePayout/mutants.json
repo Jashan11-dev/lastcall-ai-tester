@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "wrong-logic", "description": "0 counts as even, so EVEN bets win on 0 (violates R4).",
+   "edits": [{"find": "win = winningNumber != 0 && winningNumber % 2 == 0;", "replace": "win = winningNumber % 2 == 0;"}]},
+  {"id": "M2", "category": "wrong-logic", "description": "Straight-up bets pay 36:1 instead of 35:1 (violates R1).",
+   "edits": [{"find": "betCents * 35", "replace": "betCents * 36"}]},
+  {"id": "M3", "category": "wrong-logic", "description": "Red number table has 11 instead of 12 (violates R2).",
+   "edits": [{"find": "9, 12, 14", "replace": "9, 11, 14"}]}
+]

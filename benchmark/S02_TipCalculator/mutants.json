@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "rounding", "description": "Truncates instead of rounding half up (violates R1).",
+   "edits": [{"find": "(scaled + 50) / 100", "replace": "scaled / 100"}]},
+  {"id": "M2", "category": "boundary", "description": "Rejects percent = 100 (off-by-one on upper bound, violates R2).",
+   "edits": [{"find": "percent > 100", "replace": "percent >= 100"}]},
+  {"id": "M3", "category": "missing-validation", "description": "Negative bills are accepted (violates R4).",
+   "edits": [{"find": "if (billCents < 0) {", "replace": "if (false) {"}]}
+]

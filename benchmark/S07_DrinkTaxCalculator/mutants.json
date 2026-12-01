@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "wrong-logic", "description": "PST is charged on non-alcoholic items too (violates R2).",
+   "edits": [{"find": "int pst = alcoholic ? roundHalfUp(subtotalCents * 10L, 100) : 0;", "replace": "int pst = roundHalfUp(subtotalCents * 10L, 100);"}]},
+  {"id": "M2", "category": "rounding", "description": "Taxes are truncated instead of rounded half up (violates R3).",
+   "edits": [{"find": "return (int) ((numerator + denominator / 2) / denominator);", "replace": "return (int) (numerator / denominator);"}]},
+  {"id": "M3", "category": "rounding", "description": "For alcohol, a combined 15% is rounded once instead of rounding each tax separately (violates R3).",
+   "edits": [{"find": "return subtotalCents + gst + pst;", "replace": "return subtotalCents + (alcoholic ? roundHalfUp(subtotalCents * 15L, 100) : gst);"}]}
+]

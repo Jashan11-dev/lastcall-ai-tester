@@ -1,0 +1,42 @@
+You will be given a specification and a Java API. You will NOT see the implementation.
+
+Write JUnit 5 tests for `ShiftPayCalculatorImpl`. Before writing, work through this checklist and make sure the test class covers every item that applies:
+
+1. Requirements: write at least one test for every numbered requirement (R1, R2, ...) and put the requirement ID in the test method name or a comment.
+2. Examples: turn every example in the specification into an exact assertion.
+3. Boundaries: test values exactly at each boundary, one step inside and one step outside (range limits, start/end times, thresholds).
+4. Invalid input: test every invalid input the specification mentions using assertThrows with the exact exception type.
+5. Special values: test zero, empty, null, single-element and maximum cases that the specification mentions.
+6. Rounding and arithmetic: where the specification describes rounding, choose inputs where the rounding direction changes the answer (exact halves, values just above and below .5).
+7. State and sequences: for classes with state, test sequences of calls and check the state after each step, including after a rejected operation.
+8. Specification only: work out every expected value by hand from the specification. Do not assume behaviour the specification does not state.
+9. One behaviour per test, with a descriptive test name.
+
+Output rules:
+- Return exactly one complete Java file inside a single ```java code block.
+- Name the test class `ShiftPayCalculatorTest`.
+- Use only JUnit 5 (org.junit.jupiter.api.* and org.junit.jupiter.params.*) and the Java standard library. Do not use Mockito, AssertJ or Hamcrest.
+- Do not add a package declaration.
+- Do not implement or redefine the interface, the enums or `ShiftPayCalculatorImpl`. Create the object under test with `new ShiftPayCalculatorImpl(...)`.
+
+=== SPECIFICATION ===
+# S12 · Shift Pay Calculator
+
+**Context.** Under BC daily overtime rules, a server's pay for one shift depends on how long they worked. Money is integer cents; time is whole minutes.
+
+**Class under test.** `ShiftPayCalculatorImpl` — public class with a public no-argument constructor, implementing the `ShiftPayCalculator` interface below. All classes are in the default package (no package declaration).
+
+**Method.** `int grossPayCents(int hourlyRateCents, int minutesWorked)`
+
+**Requirements**
+- **R1** The first 480 minutes (8 hours) are paid at the regular hourly rate.
+- **R2** Minutes after 480 up to and including minute 720 (hours 8–12) are paid at 1.5× the rate.
+- **R3** Minutes after 720 (over 12 hours) are paid at 2× the rate.
+- **R4** Pay is calculated exactly (rate × minutes / 60 for each band) and rounded **once** at the end to the nearest cent, with exact halves rounding up. Example: rate 2000, 540 minutes → 16000 + 3000 = 19000.
+- **R5** Throw `IllegalArgumentException` if `hourlyRateCents` is 0 or negative, if `minutesWorked` is negative, or if `minutesWorked` is greater than 1440. 0 minutes is allowed and pays 0.
+=== JAVA API ===
+// File: ShiftPayCalculator.java
+/** Calculates gross pay for one shift with BC daily overtime. Money in cents, time in minutes. */
+public interface ShiftPayCalculator {
+    int grossPayCents(int hourlyRateCents, int minutesWorked);
+}

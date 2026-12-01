@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "wrong-logic", "description": "Blackjack pays 6:5 instead of 3:2 (violates R1).",
+   "edits": [{"find": "return betCents * 3 / 2;", "replace": "return betCents * 6 / 5;"}]},
+  {"id": "M2", "category": "rounding", "description": "Surrender half is rounded down (in the player's favour) instead of up (violates R3).",
+   "edits": [{"find": "return -((betCents + 1) / 2);", "replace": "return -(betCents / 2);"}]},
+  {"id": "M3", "category": "wrong-logic", "description": "A push returns the bet as a gain instead of 0 (violates R2).",
+   "edits": [{"find": "case PUSH: return 0;", "replace": "case PUSH: return betCents;"}]}
+]

@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "wrong-logic", "description": "Only one ace can be reduced from 11 to 1 (violates R2).",
+   "edits": [{"find": "while (total > 21 && softAces > 0) {", "replace": "if (total > 21 && softAces > 0) {"}]},
+  {"id": "M2", "category": "wrong-logic", "description": "isBlackjack is true for any 21, not just two-card 21 (violates R4).",
+   "edits": [{"find": "return cards.size() == 2 && value == 21;", "replace": "return value == 21;"}]},
+  {"id": "M3", "category": "boundary", "description": "The rank \"10\" is rejected (off-by-one on upper bound, violates R1).",
+   "edits": [{"find": "n >= 2 && n <= 10", "replace": "n >= 2 && n < 10"}]}
+]

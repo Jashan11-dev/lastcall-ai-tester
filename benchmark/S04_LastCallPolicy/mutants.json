@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "wrong-logic", "description": "Midnight wrap-around mishandled: 00:00-00:29 reported CLOSED (violates R1).",
+   "edits": [{"find": "if (m < 30) return ServiceStatus.OPEN;", "replace": "if (m < 30) return ServiceStatus.CLOSED;"}]},
+  {"id": "M2", "category": "boundary", "description": "Last call starts at 00:45 instead of 00:30 (violates R1/R2).",
+   "edits": [{"find": "if (m < 30) return", "replace": "if (m < 45) return"}]},
+  {"id": "M3", "category": "boundary", "description": "11:00 is reported CLOSED (opening boundary exclusive, violates R1/R3).",
+   "edits": [{"find": "m >= 11 * 60", "replace": "m > 11 * 60"}]}
+]

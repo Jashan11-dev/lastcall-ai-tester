@@ -1,0 +1,9 @@
+[
+  {"id": "M1", "category": "boundary", "description": "Double time starts after 10 hours instead of 12 (violates R2/R3).",
+   "edits": [{"find": "Math.min(minutesWorked, 720) - 480", "replace": "Math.min(minutesWorked, 600) - 480"},
+             {"find": "minutesWorked - 720", "replace": "minutesWorked - 600"}]},
+  {"id": "M2", "category": "wrong-logic", "description": "Overtime minutes are paid at straight time instead of 1.5x (violates R2).",
+   "edits": [{"find": "3L * overtime", "replace": "2L * overtime"}]},
+  {"id": "M3", "category": "rounding", "description": "Final pay is truncated instead of rounded half up (violates R4).",
+   "edits": [{"find": "(numerator + 60) / 120", "replace": "numerator / 120"}]}
+]

@@ -1,0 +1,32 @@
+You will be given a specification and a Java API. You will NOT see the implementation.
+
+Write JUnit 5 tests for `TipCalculatorImpl`.
+
+Output rules:
+- Return exactly one complete Java file inside a single ```java code block.
+- Name the test class `TipCalculatorTest`.
+- Use only JUnit 5 (org.junit.jupiter.api.* and org.junit.jupiter.params.*) and the Java standard library. Do not use Mockito, AssertJ or Hamcrest.
+- Do not add a package declaration.
+- Do not implement or redefine the interface, the enums or `TipCalculatorImpl`. Create the object under test with `new TipCalculatorImpl(...)`.
+
+=== SPECIFICATION ===
+# S02 · Tip Calculator
+
+**Context.** The POS suggests a tip on a guest's bill. All amounts are integer cents.
+
+**Class under test.** `TipCalculatorImpl` — public class with a public no-argument constructor, implementing the `TipCalculator` interface below. All classes are in the default package (no package declaration).
+
+**Method.** `int tipCents(int billCents, int percent)`
+
+**Requirements**
+- **R1** Returns `billCents * percent / 100`, rounded to the nearest cent; exact halves round **up** (e.g. 37.5 cents becomes 38).
+- **R2** `percent` must be between 0 and 100 inclusive; 0 and 100 are both valid.
+- **R3** If `percent` is below 0 or above 100, throw `IllegalArgumentException`.
+- **R4** A bill of 0 is allowed (tip is 0). If `billCents` is negative, throw `IllegalArgumentException`.
+- **R5** Bills up to 10,000,000 cents must be handled without overflow.
+=== JAVA API ===
+// File: TipCalculator.java
+/** Calculates a tip on a bill. Amounts are in cents. */
+public interface TipCalculator {
+    int tipCents(int billCents, int percent);
+}

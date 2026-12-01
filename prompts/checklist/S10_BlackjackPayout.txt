@@ -1,0 +1,46 @@
+You will be given a specification and a Java API. You will NOT see the implementation.
+
+Write JUnit 5 tests for `BlackjackPayoutImpl`. Before writing, work through this checklist and make sure the test class covers every item that applies:
+
+1. Requirements: write at least one test for every numbered requirement (R1, R2, ...) and put the requirement ID in the test method name or a comment.
+2. Examples: turn every example in the specification into an exact assertion.
+3. Boundaries: test values exactly at each boundary, one step inside and one step outside (range limits, start/end times, thresholds).
+4. Invalid input: test every invalid input the specification mentions using assertThrows with the exact exception type.
+5. Special values: test zero, empty, null, single-element and maximum cases that the specification mentions.
+6. Rounding and arithmetic: where the specification describes rounding, choose inputs where the rounding direction changes the answer (exact halves, values just above and below .5).
+7. State and sequences: for classes with state, test sequences of calls and check the state after each step, including after a rejected operation.
+8. Specification only: work out every expected value by hand from the specification. Do not assume behaviour the specification does not state.
+9. One behaviour per test, with a descriptive test name.
+
+Output rules:
+- Return exactly one complete Java file inside a single ```java code block.
+- Name the test class `BlackjackPayoutTest`.
+- Use only JUnit 5 (org.junit.jupiter.api.* and org.junit.jupiter.params.*) and the Java standard library. Do not use Mockito, AssertJ or Hamcrest.
+- Do not add a package declaration.
+- Do not implement or redefine the interface, the enums or `BlackjackPayoutImpl`. Create the object under test with `new BlackjackPayoutImpl(...)`.
+
+=== SPECIFICATION ===
+# S10 · Blackjack Payout
+
+**Context.** At a casino-night table, the dealer settles each hand. All amounts are integer cents. The result is the player's **net** gain (positive) or loss (negative).
+
+**Class under test.** `BlackjackPayoutImpl` — public class with a public no-argument constructor, implementing the `BlackjackPayout` interface below. The `Outcome` enum is also provided. All classes are in the default package (no package declaration).
+
+**Method.** `int netResultCents(int betCents, Outcome outcome)`
+
+**Requirements**
+- **R1** `BLACKJACK` pays 3:2: net = bet × 1.5, rounded **down** to the cent. Example: bet 25 → 37.
+- **R2** `WIN` pays 1:1 (net = +bet). `PUSH` returns net 0. `LOSE` gives net = −bet.
+- **R3** `SURRENDER` loses half the bet; when the bet is odd, the half is rounded **up** against the player. Example: bet 25 → −13.
+- **R4** If `betCents` is 0 or negative, throw `IllegalArgumentException`.
+- **R5** If `outcome` is null, throw `IllegalArgumentException`.
+=== JAVA API ===
+// File: BlackjackPayout.java
+/** Settles a blackjack hand. Returns the player's net result in cents. */
+public interface BlackjackPayout {
+    int netResultCents(int betCents, Outcome outcome);
+}
+
+// File: Outcome.java
+/** Result of a blackjack hand from the player's point of view. */
+public enum Outcome { BLACKJACK, WIN, PUSH, LOSE, SURRENDER }

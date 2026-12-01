@@ -1,0 +1,8 @@
+[
+  {"id": "M1", "category": "wrong-logic", "description": "Leftover cents go alphabetically, ignoring fractional remainders (violates R2).",
+   "edits": [{"find": "int cmp = Long.compare(remainders.get(b), remainders.get(a));", "replace": "int cmp = 0;"}]},
+  {"id": "M2", "category": "rounding", "description": "Leftover cents are never handed out, so shares do not sum to the pool (violates R2/R3).",
+   "edits": [{"find": "for (int i = 0; i < leftover; i++) {", "replace": "for (int i = 0; i < 0; i++) {"}]},
+  {"id": "M3", "category": "wrong-logic", "description": "Employees with 0 minutes are left out of the result (violates R4).",
+   "edits": [{"find": "long scaled = (long) poolCents * e.getValue();", "replace": "if (e.getValue() == 0) {\n                continue;\n            }\n            long scaled = (long) poolCents * e.getValue();"}]}
+]
