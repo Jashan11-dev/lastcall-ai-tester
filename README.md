@@ -75,6 +75,33 @@ python3 harness/analyze.py                   # writes results/summary.md
 
 `make all` runs validate, evaluate and analyze. Everything is deterministic given the saved AI replies.
 
+**Experiment 2 (operator mutants)** and the partial second run:
+
+```bash
+python3 harness/generate_mutants.py                                   # writes benchmark/*/auto_mutants.json (397 mutants)
+python3 harness/run_eval.py --runs run1 --mutant-set auto --results-dir results/raw_auto
+python3 harness/analyze.py --results-dir results/raw_auto --out results/summary_auto.md
+python3 harness/run_eval.py --runs run2 --results-dir results/raw_run2_partial
+python3 harness/analyze.py --results-dir results/raw_run2_partial --out results/summary_run2_partial.md
+```
+
+Surviving mutants were checked with a differential fuzzer (`harness/equivalence/EquivalenceFuzzer.java`);
+see `results/surviving_mutants_review.csv` and `results/equivalence_fuzz.txt`. Every test that failed on
+the reference implementation was reviewed by hand in `docs/false_alarm_review.md`.
+
+## Key results
+
+| | Basic | Checklist |
+|---|---|---|
+| Suites compiled (run1) | 15/15 | 15/15 |
+| Seeded faults detected (Exp. 1) | 45/45 | 45/45 |
+| Operator mutants killed (Exp. 2) | 389/397 (389/390 non-equivalent) | 389/397 (389/390 non-equivalent) |
+| Tests / assertions | 1,058 / 655 | 943 / 880 |
+| Genuinely wrong AI assertions (run1 + run2) | 2 | 0 |
+
+Ten of the twelve tests that failed on the "correct" reference were correct AI tests exposing
+integer-overflow defects in the reference implementations of S10 and S15.
+
 ## Collecting AI replies (data collection protocol)
 
 1. `python3 harness/build_prompts.py` (prompts are already committed; this only regenerates them).
